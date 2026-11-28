@@ -1,17 +1,17 @@
 {
   "portal_brand": "SARKARI NAUKAR BANEGA",
-  "updated_at": "29 Nov 2026, 01:34:22 AM IST",
-  "last_2hr_sync_ist": "29 Nov 2026, 01:34:22 AM IST",
-  "last_2hr_sync_iso": "2026-11-29T01:34:09+05:30",
+  "updated_at": "29 Nov 2026, 03:36:20 AM IST",
+  "last_2hr_sync_ist": "29 Nov 2026, 03:36:20 AM IST",
+  "last_2hr_sync_iso": "2026-11-29T03:36:04+05:30",
   "window_days": 15,
-  "pruned_posts_last_run": 12,
-  "unseen_auto_published_count": 1528,
+  "pruned_posts_last_run": 10,
+  "unseen_auto_published_count": 1527,
   "category_counts": {
-    "latest_jobs": 447,
-    "results": 250,
-    "admit_cards": 473,
-    "answer_keys": 133,
-    "syllabus": 106,
+    "latest_jobs": 449,
+    "results": 252,
+    "admit_cards": 474,
+    "answer_keys": 131,
+    "syllabus": 102,
     "admissions": 119
   },
   "trending_top_6": [
