@@ -62,6 +62,36 @@
     {
       "@context": "https://schema.org/",
       "@type": "JobPosting",
+      "title": "UKSSSC Sub-Inspector Civil Police Online Form 2026",
+      "description": "<p>UKSSSC Sub-Inspector Civil Police Recruitment 2026 Apply Online .</p>",
+      "identifier": {
+        "@type": "PropertyValue",
+        "name": "SARKARI NAUKAR BANEGA",
+        "value": "ce0dfa90c206"
+      },
+      "datePosted": "2026-12-01",
+      "validThrough": "2026-12-31T23:59:59+05:30",
+      "employmentType": "FULL_TIME",
+      "directApply": true,
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "UKSSSC Sub-Inspector Civil Police",
+        "sameAs": "https://sssc.uk.gov.in/"
+      },
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Uttarakhand",
+          "addressRegion": "Uttarakhand",
+          "addressCountry": "IN"
+        }
+      },
+      "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form"
+    },
+    {
+      "@context": "https://schema.org/",
+      "@type": "JobPosting",
       "title": "AP DSC 2721 Teacher Online Form 2026",
       "description": "<p>Eligible candidates can submit applications at tet2dsc.apcfss.in from 11 to 30 November 2026 . The recruitment examinations are scheduled from 20 December 2026 to 13 January 2027 . Check the notification-wise vacancy breakup, age limits, fee, selection rules, district-wise openings and official syllabus below.</p>",
       "identifier": {
@@ -2297,37 +2327,6 @@
         }
       },
       "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form"
-    },
-    {
-      "@context": "https://schema.org/",
-      "@type": "JobPosting",
-      "title": "Police dept embarks on recruitment to fill 1,534 posts",
-      "description": "<p>Official notification for Police dept embarks on recruitment to fill 1,534 posts. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.</p>",
-      "identifier": {
-        "@type": "PropertyValue",
-        "name": "SARKARI NAUKAR BANEGA",
-        "value": "00f34edd4730"
-      },
-      "datePosted": "2026-11-27",
-      "validThrough": "2026-12-27T23:59:59+05:30",
-      "employmentType": "FULL_TIME",
-      "directApply": true,
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "Police Recruitment Board",
-        "sameAs": "https://licindia.in"
-      },
-      "jobLocation": {
-        "@type": "Place",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "All India / Central",
-          "addressRegion": "All India / Central",
-          "addressCountry": "IN"
-        }
-      },
-      "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form",
-      "totalJobOpenings": 1534
     }
   ]
 }
