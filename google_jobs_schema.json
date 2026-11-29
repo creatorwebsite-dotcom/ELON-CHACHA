@@ -246,6 +246,37 @@
     {
       "@context": "https://schema.org/",
       "@type": "JobPosting",
+      "title": "District Programme Officer Raebareli Anganwadi Sahayika Online Form 2026 (172 Vacancy)",
+      "description": "<p>Office of the District Programme Officer, Raebareli (District Programme Officer Raebareli), Uttar Pradesh, has invited applications for 172 posts of Anganwadi Sahayika under Advt No. /जि0का0अधि0/आ0वा0स0विज्ञप्ति/2026-27. The online application is open from 29 November 2026 to 19 December 2026.</p>",
+      "identifier": {
+        "@type": "PropertyValue",
+        "name": "SARKARI NAUKAR BANEGA",
+        "value": "a6098d87ac2e"
+      },
+      "datePosted": "2026-11-29",
+      "validThrough": "2026-12-19T23:59:59+05:30",
+      "employmentType": "FULL_TIME",
+      "directApply": true,
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "District Programme Officer Raebareli Anganwadi Sahayika",
+        "sameAs": "http://upanganwadibharti.in"
+      },
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "All India / Central",
+          "addressRegion": "All India / Central",
+          "addressCountry": "IN"
+        }
+      },
+      "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form",
+      "totalJobOpenings": 172
+    },
+    {
+      "@context": "https://schema.org/",
+      "@type": "JobPosting",
       "title": "SSC CHSL New Exam Date Announced Today Update | #recruitment #ssc #sscchsl #govtjobs #buxar",
       "description": "<p>Official notification for SSC CHSL New Exam Date Announced Today Update | #recruitment #ssc #sscchsl #govtjobs #buxar. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.</p>",
       "identifier": {
@@ -876,6 +907,37 @@
       },
       "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form",
       "totalJobOpenings": 17735
+    },
+    {
+      "@context": "https://schema.org/",
+      "@type": "JobPosting",
+      "title": "District Programme Officer, Sultanpur Anganwadi Sahayika Online Form 2026 (106 Vacancy)",
+      "description": "<p>Office of the District Programme Officer, Sultanpur, Uttar Pradesh, has invited applications for 106 posts of Anganwadi Sahayika under Advt No. /जि0का0अधि0/बा0वि0परि0/विज्ञप्ति/आ0बा0स0/2026-27. Applications are accepted online until 19 December 2026.</p>",
+      "identifier": {
+        "@type": "PropertyValue",
+        "name": "SARKARI NAUKAR BANEGA",
+        "value": "ba8b96c64743"
+      },
+      "datePosted": "2026-11-28",
+      "validThrough": "2026-12-19T23:59:59+05:30",
+      "employmentType": "FULL_TIME",
+      "directApply": true,
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "District Programme Officer, Sultanpur Anganwadi Sahayika",
+        "sameAs": "http://upanganwadibharti.in"
+      },
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "All India / Central",
+          "addressRegion": "All India / Central",
+          "addressCountry": "IN"
+        }
+      },
+      "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form",
+      "totalJobOpenings": 106
     },
     {
       "@context": "https://schema.org/",
@@ -2028,6 +2090,68 @@
     {
       "@context": "https://schema.org/",
       "@type": "JobPosting",
+      "title": "District Programme Officer, Jhansi Anganwadi Sahayika Online Form 2026 (57 Vacancy)",
+      "description": "<p>Office of the District Programme Officer, Jhansi, Uttar Pradesh, has invited applications for 57 posts of Anganwadi Sahayika under Advt No. /Ji.Ka./Ba.Vi.Pari./Aa.Ba.Saha.Chayan/Vigyapti/2026-27. Applications are accepted online until 16 December 2026.</p>",
+      "identifier": {
+        "@type": "PropertyValue",
+        "name": "SARKARI NAUKAR BANEGA",
+        "value": "d1a56a426e93"
+      },
+      "datePosted": "2026-11-27",
+      "validThrough": "2026-12-16T23:59:59+05:30",
+      "employmentType": "FULL_TIME",
+      "directApply": true,
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "District Programme Officer, Jhansi Anganwadi Sahayika",
+        "sameAs": "https://www.upanganwadibharti.in"
+      },
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "All India / Central",
+          "addressRegion": "All India / Central",
+          "addressCountry": "IN"
+        }
+      },
+      "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form",
+      "totalJobOpenings": 57
+    },
+    {
+      "@context": "https://schema.org/",
+      "@type": "JobPosting",
+      "title": "District Programme Officer Amroha Anganwadi Sahayika Online Form 2026 (155 Vacancy)",
+      "description": "<p>Office of the District Programme Officer, Amroha (District Programme Officer Amroha), Uttar Pradesh, has invited applications for 155 posts of Anganwadi Sahayika under Advt No. /जि0का0अधि0/बा0वि0परि0/विज्ञप्ति/2026-27. The online application is open from 27 November 2026 to 17 December 2026.</p>",
+      "identifier": {
+        "@type": "PropertyValue",
+        "name": "SARKARI NAUKAR BANEGA",
+        "value": "ccecac17cd61"
+      },
+      "datePosted": "2026-11-27",
+      "validThrough": "2026-12-17T23:59:59+05:30",
+      "employmentType": "FULL_TIME",
+      "directApply": true,
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "District Programme Officer Amroha Anganwadi Sahayika",
+        "sameAs": "http://upanganwadibharti.in"
+      },
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "All India / Central",
+          "addressRegion": "All India / Central",
+          "addressCountry": "IN"
+        }
+      },
+      "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form",
+      "totalJobOpenings": 155
+    },
+    {
+      "@context": "https://schema.org/",
+      "@type": "JobPosting",
       "title": "NHPC Trainee Engineer and Officer Online Form 2026 (47 Vacancy)",
       "description": "<p>NHPC Limited has released the notification for NHPC Trainee Engineer and Officer Recruitment 2026 through GATE 2026, offering 47 vacancies across Electronics and Communication, Environment, Information Technology, Geology and Geophysics disciplines. The recruitment includes 45 vacancies under the main vacancy table and two separately listed PwBD vacancies.</p>",
       "identifier": {
@@ -2203,126 +2327,6 @@
           "@type": "PostalAddress",
           "addressLocality": "All India / Central",
           "addressRegion": "All India / Central",
-          "addressCountry": "IN"
-        }
-      },
-      "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form"
-    },
-    {
-      "@context": "https://schema.org/",
-      "@type": "JobPosting",
-      "title": "Kerala to raise women's share in Police recruitment to 30 per cent: Chennithala",
-      "description": "<p>Official notification for Kerala to raise women's share in Police recruitment to 30 per cent: Chennithala. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.</p>",
-      "identifier": {
-        "@type": "PropertyValue",
-        "name": "SARKARI NAUKAR BANEGA",
-        "value": "a75bbc1d68f8"
-      },
-      "datePosted": "2026-11-26",
-      "validThrough": "2026-12-26T23:59:59+05:30",
-      "employmentType": "FULL_TIME",
-      "directApply": true,
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "Kerala Recruitment Board",
-        "sameAs": "https://licindia.in"
-      },
-      "jobLocation": {
-        "@type": "Place",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "All India / Central",
-          "addressRegion": "All India / Central",
-          "addressCountry": "IN"
-        }
-      },
-      "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form"
-    },
-    {
-      "@context": "https://schema.org/",
-      "@type": "JobPosting",
-      "title": "Women to get 30 per cent share in Kerala police recruitment: Chennithala",
-      "description": "<p>Official notification for Women to get 30 per cent share in Kerala police recruitment: Chennithala. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.</p>",
-      "identifier": {
-        "@type": "PropertyValue",
-        "name": "SARKARI NAUKAR BANEGA",
-        "value": "dfbe973e5390"
-      },
-      "datePosted": "2026-11-26",
-      "validThrough": "2026-12-26T23:59:59+05:30",
-      "employmentType": "FULL_TIME",
-      "directApply": true,
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "Women Recruitment Board",
-        "sameAs": "https://licindia.in"
-      },
-      "jobLocation": {
-        "@type": "Place",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "All India / Central",
-          "addressRegion": "All India / Central",
-          "addressCountry": "IN"
-        }
-      },
-      "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form"
-    },
-    {
-      "@context": "https://schema.org/",
-      "@type": "JobPosting",
-      "title": "South Indian Bank Junior Officer Recruitment 2026 Notification Out, Vacancies, Application Dates",
-      "description": "<p>Official notification for South Indian Bank Junior Officer Recruitment 2026 Notification Out, Vacancies, Application Dates. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.</p>",
-      "identifier": {
-        "@type": "PropertyValue",
-        "name": "SARKARI NAUKAR BANEGA",
-        "value": "8d659f505737"
-      },
-      "datePosted": "2026-11-26",
-      "validThrough": "2026-12-27T23:59:59+05:30",
-      "employmentType": "FULL_TIME",
-      "directApply": true,
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "South Recruitment Board",
-        "sameAs": "https://licindia.in"
-      },
-      "jobLocation": {
-        "@type": "Place",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "All India / Central",
-          "addressRegion": "All India / Central",
-          "addressCountry": "IN"
-        }
-      },
-      "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form"
-    },
-    {
-      "@context": "https://schema.org/",
-      "@type": "JobPosting",
-      "title": "BPSC Agriculture Department Posts Online Form 2026",
-      "description": "<p>The Bihar Public Service Commission (BPSC) has announced the BPSC Agriculture Department Recruitment 2026 for 147 vacancies under the Agriculture Department, Government of Bihar. The recruitment covers Assistant Director (Agricultural Engineering), Assistant Director (Statistics), Assistant Controller (Weights and Measures), Assistant Director (Chemistry) and Assistant Director (Plant Protection) posts under Advertisement Nos. 17/2026 to 21/2026.</p>",
-      "identifier": {
-        "@type": "PropertyValue",
-        "name": "SARKARI NAUKAR BANEGA",
-        "value": "83199e315fc6"
-      },
-      "datePosted": "2026-11-26",
-      "validThrough": "2027-01-09T23:59:59+05:30",
-      "employmentType": "FULL_TIME",
-      "directApply": true,
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "BPSC Agriculture Department Posts",
-        "sameAs": "https://bpsc.bihar.gov.in/"
-      },
-      "jobLocation": {
-        "@type": "Place",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "Bihar",
-          "addressRegion": "Bihar",
           "addressCountry": "IN"
         }
       },
