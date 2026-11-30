@@ -183,6 +183,36 @@
     {
       "@context": "https://schema.org/",
       "@type": "JobPosting",
+      "title": "Canada Moves Ahead With Defense Bank Despite Slow Recruitment",
+      "description": "<p>Official notification for Canada Moves Ahead With Defense Bank Despite Slow Recruitment. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.</p>",
+      "identifier": {
+        "@type": "PropertyValue",
+        "name": "SARKARI NAUKAR BANEGA",
+        "value": "8f7e44cf714a"
+      },
+      "datePosted": "2026-11-30",
+      "validThrough": "2026-12-30T23:59:59+05:30",
+      "employmentType": "FULL_TIME",
+      "directApply": true,
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "Canada Recruitment Board",
+        "sameAs": "https://ssc.gov.in"
+      },
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "All India / Central",
+          "addressRegion": "All India / Central",
+          "addressCountry": "IN"
+        }
+      },
+      "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form"
+    },
+    {
+      "@context": "https://schema.org/",
+      "@type": "JobPosting",
       "title": "SBI Recruitment 2026 : Apply for 21 Rajbhasha Adhikari posts",
       "description": "<p>Official notification for SBI Recruitment 2026 : Apply for 21 Rajbhasha Adhikari posts. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.</p>",
       "identifier": {
@@ -573,6 +603,37 @@
     {
       "@context": "https://schema.org/",
       "@type": "JobPosting",
+      "title": "PSPCL Lineman Apprentice Notification 2026-27 Out, 2500 Vacancies, Application Dates",
+      "description": "<p>Official notification for PSPCL Lineman Apprentice Notification 2026-27 Out, 2500 Vacancies, Application Dates. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.</p>",
+      "identifier": {
+        "@type": "PropertyValue",
+        "name": "SARKARI NAUKAR BANEGA",
+        "value": "2e1e4b72ffc1"
+      },
+      "datePosted": "2026-11-30",
+      "validThrough": "2026-12-30T23:59:59+05:30",
+      "employmentType": "FULL_TIME",
+      "directApply": true,
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "PSPCL Recruitment Board",
+        "sameAs": "https://licindia.in"
+      },
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "All India / Central",
+          "addressRegion": "All India / Central",
+          "addressCountry": "IN"
+        }
+      },
+      "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form",
+      "totalJobOpenings": 2500
+    },
+    {
+      "@context": "https://schema.org/",
+      "@type": "JobPosting",
       "title": "SSC MTS / Havaldar Final Vacancy Notice 2026 – Out",
       "description": "<p>Staff Selection Commission (SSC), has released the Final Result on its official website for the SSC MTS / Havaldar Examination 2026. The PET / PST Exam was conducted on 24 – 31 August 2026, and the last date to submit the application form was 24 July 2025 . Candidates can check their Final Result using their Enrollment Number, Registration Number, or Date of Birth by logging into the portal. The direct link is provided below.</p>",
       "identifier": {
@@ -630,6 +691,37 @@
       },
       "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form",
       "totalJobOpenings": 2721
+    },
+    {
+      "@context": "https://schema.org/",
+      "@type": "JobPosting",
+      "title": "Kerala High Court Assistant Online Form 2026 (59 Vacancy)",
+      "description": "<p>The application window has not opened yet; filing of online applications starts on 4 December 2026. The examination date has not been announced in the notification, and the High Court says the test and interview schedule will be published on its recruitment portal.</p>",
+      "identifier": {
+        "@type": "PropertyValue",
+        "name": "SARKARI NAUKAR BANEGA",
+        "value": "618af7fd0573"
+      },
+      "datePosted": "2026-11-30",
+      "validThrough": "2026-03-14T23:59:59+05:30",
+      "employmentType": "FULL_TIME",
+      "directApply": true,
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "Kerala High Court Assistant",
+        "sameAs": "https://hckrecruitment.keralacourts.in"
+      },
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "All India / Central",
+          "addressRegion": "All India / Central",
+          "addressCountry": "IN"
+        }
+      },
+      "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form",
+      "totalJobOpenings": 59
     },
     {
       "@context": "https://schema.org/",
@@ -2232,97 +2324,6 @@
         }
       },
       "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form"
-    },
-    {
-      "@context": "https://schema.org/",
-      "@type": "JobPosting",
-      "title": "Women’s Development Bank or microfinance institution? Recruitment advert raises questions Link in the comments",
-      "description": "<p>Official notification for Women’s Development Bank or microfinance institution? Recruitment advert raises questions Link in the comments. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.</p>",
-      "identifier": {
-        "@type": "PropertyValue",
-        "name": "SARKARI NAUKAR BANEGA",
-        "value": "5182b5c5c837"
-      },
-      "datePosted": "2026-11-27",
-      "validThrough": "2026-12-27T23:59:59+05:30",
-      "employmentType": "FULL_TIME",
-      "directApply": true,
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "Women’s Recruitment Board",
-        "sameAs": "https://ssc.gov.in"
-      },
-      "jobLocation": {
-        "@type": "Place",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "All India / Central",
-          "addressRegion": "All India / Central",
-          "addressCountry": "IN"
-        }
-      },
-      "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form"
-    },
-    {
-      "@context": "https://schema.org/",
-      "@type": "JobPosting",
-      "title": "DSSSB Vacancies | Delhi Subordinate Services Selection Board",
-      "description": "<p>Official notification for DSSSB Vacancies | Delhi Subordinate Services Selection Board. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.</p>",
-      "identifier": {
-        "@type": "PropertyValue",
-        "name": "SARKARI NAUKAR BANEGA",
-        "value": "cacea253aa65"
-      },
-      "datePosted": "2026-11-27",
-      "validThrough": "2026-12-29T23:59:59+05:30",
-      "employmentType": "FULL_TIME",
-      "directApply": true,
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "DSSSB Recruitment Board",
-        "sameAs": "https://dsssb.delhi.gov.in"
-      },
-      "jobLocation": {
-        "@type": "Place",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "Delhi",
-          "addressRegion": "Delhi",
-          "addressCountry": "IN"
-        }
-      },
-      "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form"
-    },
-    {
-      "@context": "https://schema.org/",
-      "@type": "JobPosting",
-      "title": "BHEL Various Posts Online Form 2026 (40 Vacancy)",
-      "description": "<p>The official notification does not specify the application fee.</p>",
-      "identifier": {
-        "@type": "PropertyValue",
-        "name": "SARKARI NAUKAR BANEGA",
-        "value": "145fe8cfaf85"
-      },
-      "datePosted": "2026-11-27",
-      "validThrough": "2026-12-10T23:59:59+05:30",
-      "employmentType": "FULL_TIME",
-      "directApply": true,
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "BHEL Various Posts",
-        "sameAs": "https://trichy.bhel.com"
-      },
-      "jobLocation": {
-        "@type": "Place",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "All India / Central",
-          "addressRegion": "All India / Central",
-          "addressCountry": "IN"
-        }
-      },
-      "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form",
-      "totalJobOpenings": 40
     }
   ]
 }
