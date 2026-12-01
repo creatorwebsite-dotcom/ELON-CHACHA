@@ -1,18 +1,18 @@
 {
   "portal_brand": "SARKARI NAUKAR BANEGA",
-  "updated_at": "01 Dec 2026, 07:36:08 AM IST",
-  "last_2hr_sync_ist": "01 Dec 2026, 07:36:08 AM IST",
-  "last_2hr_sync_iso": "2026-12-01T07:35:54+05:30",
+  "updated_at": "01 Dec 2026, 09:40:58 AM IST",
+  "last_2hr_sync_ist": "01 Dec 2026, 09:40:58 AM IST",
+  "last_2hr_sync_iso": "2026-12-01T09:40:43+05:30",
   "window_days": 15,
-  "pruned_posts_last_run": 6,
-  "unseen_auto_published_count": 1673,
+  "pruned_posts_last_run": 209,
+  "unseen_auto_published_count": 1485,
   "category_counts": {
-    "latest_jobs": 496,
-    "results": 246,
-    "admit_cards": 524,
-    "answer_keys": 144,
-    "syllabus": 119,
-    "admissions": 144
+    "latest_jobs": 454,
+    "results": 217,
+    "admit_cards": 485,
+    "answer_keys": 110,
+    "syllabus": 104,
+    "admissions": 115
   },
   "trending_top_6": [
     {
@@ -61,12 +61,12 @@
       "active": true
     },
     {
-      "id": "62f624193a77",
-      "title": "TNUSRB Constable and SI Notification 2026-27 Out Soon For 34000 Vacancies, Check Details",
-      "sub": "Syllabus",
-      "url": "https://ssc.gov.in",
-      "details": "Official notification for TNUSRB Constable and SI Notification 2026-27 Out Soon For 34000 Vacancies, Check Details. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.",
-      "rushScore": 125,
+      "id": "7b415813e388",
+      "title": "IBPS RRB 15th Officer Assistant Pre Admit Card 2026",
+      "sub": "Admit Card",
+      "url": "https://ibpsreg.ibps.in/rrboaxvaug26/",
+      "details": "IBPS Rural Regional Bank (RRB) XV Recruitment 2026. Those candidates who are interested in this IBPS RRB 15th Office Assistant, Officer Scale I, Officer Scale II and Officer Scale III Examination can Download Admit Card. Read the notification for recruitment eligibility, post information, selection procedure, age limit, pay scale and all other information.",
+      "rushScore": 123,
       "active": true
     }
   ],
