@@ -1,18 +1,18 @@
 {
   "portal_brand": "SARKARI NAUKAR BANEGA",
-  "updated_at": "02 Dec 2026, 09:35:03 AM IST",
-  "last_2hr_sync_ist": "02 Dec 2026, 09:35:03 AM IST",
-  "last_2hr_sync_iso": "2026-12-02T09:34:51+05:30",
+  "updated_at": "02 Dec 2026, 11:35:14 AM IST",
+  "last_2hr_sync_ist": "02 Dec 2026, 11:35:14 AM IST",
+  "last_2hr_sync_iso": "2026-12-02T11:34:57+05:30",
   "window_days": 15,
-  "pruned_posts_last_run": 3,
-  "unseen_auto_published_count": 1684,
+  "pruned_posts_last_run": 4,
+  "unseen_auto_published_count": 1707,
   "category_counts": {
-    "latest_jobs": 506,
-    "results": 244,
-    "admit_cards": 536,
-    "answer_keys": 137,
-    "syllabus": 118,
-    "admissions": 143
+    "latest_jobs": 514,
+    "results": 248,
+    "admit_cards": 540,
+    "answer_keys": 141,
+    "syllabus": 119,
+    "admissions": 145
   },
   "trending_top_6": [
     {
@@ -22,6 +22,15 @@
       "url": "https://apply.upessc.org/",
       "details": "Update: UPESSC has extended the last date for online application and fee payment for Advertisement No. 07/2026 (TGT) to 28 November 2026, and the last date for correction in the online application to 30 November 2026. The written examination dates (23 and 24 December 2026) and all other terms are unchanged.",
       "rushScore": 140,
+      "active": true
+    },
+    {
+      "id": "43865d0d8e5e",
+      "title": "IBPS Clerk Prelims Result 2026 Out Today",
+      "sub": "Result",
+      "url": "https://cgrs.ibps.in/",
+      "details": "The IBPS Clerk recruitment process is being conducted for 11,663 Customer Service Associate vacancies in participating public sector banks. Candidates who qualify in the preliminary examination will be eligible to appear for the mains examination scheduled for 27 December 2026. The direct result link will be available below once IBPS officially activates it.",
+      "rushScore": 125,
       "active": true
     },
     {
@@ -58,15 +67,6 @@
       "url": "https://licindia.in",
       "details": "Official notification for Odisha Police Vacancy | Over 26,000 Posts Remain Vacant, Recruitment Begins. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.",
       "rushScore": 125,
-      "active": true
-    },
-    {
-      "id": "7b415813e388",
-      "title": "IBPS RRB 15th Officer Assistant Pre Admit Card 2026",
-      "sub": "Admit Card",
-      "url": "https://ibpsreg.ibps.in/rrboaxvaug26/",
-      "details": "IBPS Rural Regional Bank (RRB) XV Recruitment 2026. Those candidates who are interested in this IBPS RRB 15th Office Assistant, Officer Scale I, Officer Scale II and Officer Scale III Examination can Download Admit Card. Read the notification for recruitment eligibility, post information, selection procedure, age limit, pay scale and all other information.",
-      "rushScore": 123,
       "active": true
     }
   ],
