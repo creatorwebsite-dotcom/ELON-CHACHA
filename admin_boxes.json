@@ -1,20 +1,29 @@
 {
   "portal_brand": "SARKARI NAUKAR BANEGA",
-  "updated_at": "02 Dec 2026, 05:35:02 PM IST",
-  "last_2hr_sync_ist": "02 Dec 2026, 05:35:02 PM IST",
-  "last_2hr_sync_iso": "2026-12-02T17:34:46+05:30",
+  "updated_at": "02 Dec 2026, 07:34:49 PM IST",
+  "last_2hr_sync_ist": "02 Dec 2026, 07:34:49 PM IST",
+  "last_2hr_sync_iso": "2026-12-02T19:34:36+05:30",
   "window_days": 15,
-  "pruned_posts_last_run": 227,
-  "unseen_auto_published_count": 1555,
+  "pruned_posts_last_run": 7,
+  "unseen_auto_published_count": 1578,
   "category_counts": {
-    "latest_jobs": 458,
-    "results": 205,
-    "admit_cards": 503,
-    "answer_keys": 128,
-    "syllabus": 121,
-    "admissions": 140
+    "latest_jobs": 472,
+    "results": 207,
+    "admit_cards": 507,
+    "answer_keys": 129,
+    "syllabus": 122,
+    "admissions": 141
   },
   "trending_top_6": [
+    {
+      "id": "ce78744f8662",
+      "title": "Railway RRC CR Apprentice Online Form 2026 (2861 Posts) – Last Date Today",
+      "sub": "Today Last Date",
+      "url": "https://rrccr.com/",
+      "details": "Railway Recruitment Cell (RRC-CR) , has released a notification on the official website for the recruitment of RRC CR Apprentice Posts. This recruitment is for 2861 positions. RRC Application Form has started on 03 November 2026 & the candidates can apply until 02 December 2026 . Candidates must check the complete details for RRC CR Apprentice Recruitment 2026. which has given below.",
+      "rushScore": 140,
+      "active": true
+    },
     {
       "id": "72e0bbf94048",
       "title": "UPESSC 17735 Assistant Teacher Online Form 2026",
@@ -57,15 +66,6 @@
       "sub": "Latest Jobs",
       "url": "https://licindia.in",
       "details": "Official notification for Gujarat Police Recruitment: 12752 Vacancies Announced, Harsh Sanghavi Urges Youth to Start Preparing. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.",
-      "rushScore": 125,
-      "active": true
-    },
-    {
-      "id": "f4b3aded0bc9",
-      "title": "Odisha Police Vacancy | Over 26,000 Posts Remain Vacant, Recruitment Begins",
-      "sub": "Latest Jobs",
-      "url": "https://licindia.in",
-      "details": "Official notification for Odisha Police Vacancy | Over 26,000 Posts Remain Vacant, Recruitment Begins. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.",
       "rushScore": 125,
       "active": true
     }
