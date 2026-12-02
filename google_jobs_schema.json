@@ -304,6 +304,36 @@
     {
       "@context": "https://schema.org/",
       "@type": "JobPosting",
+      "title": "NTA AISSEE 2027 Online Form – Last Date Today",
+      "description": "<p>Application Fee General / OBC / EWS : ₹ 850/- SC / ST : ₹ 700/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet</p>",
+      "identifier": {
+        "@type": "PropertyValue",
+        "name": "SARKARI NAUKAR BANEGA",
+        "value": "0002557f19f4"
+      },
+      "datePosted": "2026-12-02",
+      "validThrough": "2026-12-02T23:59:59+05:30",
+      "employmentType": "FULL_TIME",
+      "directApply": true,
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "NTA AISSEE 2027",
+        "sameAs": "https://exams.nta.nic.in/sainik-school-society/"
+      },
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "All India / Central",
+          "addressRegion": "All India / Central",
+          "addressCountry": "IN"
+        }
+      },
+      "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form"
+    },
+    {
+      "@context": "https://schema.org/",
+      "@type": "JobPosting",
       "title": "Railway RRB Isolated Categories Online Form 2026",
       "description": "<p>Railway Recruitment Board RRB , has released a Notification on its official website for the Recruitment of Railway Isolated Categories Various Posts. This recruitment is for 191 positions Tentative. RRB Application Form has started on 05 November 2026 &amp; the candidates can apply until 04 December 2026 . Candidates must check the complete details for Railway RRB Isolated Categories Recruitment 2026. Link are given below. ( Advt. No. CEN 09/2026 )</p>",
       "identifier": {
@@ -2289,36 +2319,6 @@
           "@type": "PostalAddress",
           "addressLocality": "All India / Central",
           "addressRegion": "All India / Central",
-          "addressCountry": "IN"
-        }
-      },
-      "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form"
-    },
-    {
-      "@context": "https://schema.org/",
-      "@type": "JobPosting",
-      "title": "UP Police Bharti 2026-27 | UPSI & UPP Constable Notification Update 🚨| UP Police Vacancy Update",
-      "description": "<p>Official notification for UP Police Bharti 2026-27 | UPSI &amp; UPP Constable Notification Update 🚨| UP Police Vacancy Update. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.</p>",
-      "identifier": {
-        "@type": "PropertyValue",
-        "name": "SARKARI NAUKAR BANEGA",
-        "value": "ba3c33496d63"
-      },
-      "datePosted": "2026-11-30",
-      "validThrough": "2027-01-01T23:59:59+05:30",
-      "employmentType": "FULL_TIME",
-      "directApply": true,
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "UP Recruitment Board",
-        "sameAs": "https://licindia.in"
-      },
-      "jobLocation": {
-        "@type": "Place",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "Uttar Pradesh",
-          "addressRegion": "Uttar Pradesh",
           "addressCountry": "IN"
         }
       },
