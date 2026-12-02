@@ -243,6 +243,36 @@
     {
       "@context": "https://schema.org/",
       "@type": "JobPosting",
+      "title": "🚨 RRB NTPC Graduate 2026 CBT 1 Exam Dates Announced!",
+      "description": "<p>Official notification for 🚨 RRB NTPC Graduate 2026 CBT 1 Exam Dates Announced!. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.</p>",
+      "identifier": {
+        "@type": "PropertyValue",
+        "name": "SARKARI NAUKAR BANEGA",
+        "value": "906b2dc576bb"
+      },
+      "datePosted": "2026-12-01",
+      "validThrough": "2027-01-01T23:59:59+05:30",
+      "employmentType": "FULL_TIME",
+      "directApply": true,
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "🚨 Recruitment Board",
+        "sameAs": "https://indianrailways.gov.in"
+      },
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "All India / Central",
+          "addressRegion": "All India / Central",
+          "addressCountry": "IN"
+        }
+      },
+      "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form"
+    },
+    {
+      "@context": "https://schema.org/",
+      "@type": "JobPosting",
       "title": "MoEFCC Various Posts Recruitment 2026 (81 Vacancy)",
       "description": "<p>Detail Information Circular number 12026/02/2026-IFS-I [E- 311076] Circular First Vacancy Circular, Vacancy Year 2027 Posts ADGF, DDGF, IGF, DIGF and AIGF levels Total vacancies 81 (sum of the five levels in Annexure-II; tentative) Basis of appointment Tenure deputation under the Central Staffing Scheme of the Ministry How to apply By email to [email protected] Date of circular 13 October 2026 Last date 1 January 2027 Website MOEF website</p>",
       "identifier": {
@@ -1135,6 +1165,36 @@
         "@type": "Organization",
         "name": "Mayor Recruitment Board",
         "sameAs": "https://licindia.in"
+      },
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "All India / Central",
+          "addressRegion": "All India / Central",
+          "addressCountry": "IN"
+        }
+      },
+      "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form"
+    },
+    {
+      "@context": "https://schema.org/",
+      "@type": "JobPosting",
+      "title": "🔥 NEW JOB ALERT 📌 Rajbhasha Adhikari SBI Bharti 2026",
+      "description": "<p>Official notification for 🔥 NEW JOB ALERT 📌 Rajbhasha Adhikari SBI Bharti 2026. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.</p>",
+      "identifier": {
+        "@type": "PropertyValue",
+        "name": "SARKARI NAUKAR BANEGA",
+        "value": "87433c46440a"
+      },
+      "datePosted": "2026-12-01",
+      "validThrough": "2027-01-01T23:59:59+05:30",
+      "employmentType": "FULL_TIME",
+      "directApply": true,
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "🔥 Recruitment Board",
+        "sameAs": "https://sbi.co.in/web/careers"
       },
       "jobLocation": {
         "@type": "Place",
@@ -2248,66 +2308,6 @@
         "@type": "Organization",
         "name": "NIA 111 DEO, ASI, Head Constable Offline Form",
         "sameAs": "https://nia.mha.gov.in/"
-      },
-      "jobLocation": {
-        "@type": "Place",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "All India / Central",
-          "addressRegion": "All India / Central",
-          "addressCountry": "IN"
-        }
-      },
-      "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form"
-    },
-    {
-      "@context": "https://schema.org/",
-      "@type": "JobPosting",
-      "title": "Queensland Police Recruitment Seminar | How to join QPS",
-      "description": "<p>Official notification for Queensland Police Recruitment Seminar | How to join QPS. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.</p>",
-      "identifier": {
-        "@type": "PropertyValue",
-        "name": "SARKARI NAUKAR BANEGA",
-        "value": "e0c0fc2bd730"
-      },
-      "datePosted": "2026-11-30",
-      "validThrough": "2026-12-30T23:59:59+05:30",
-      "employmentType": "FULL_TIME",
-      "directApply": true,
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "Queensland Recruitment Board",
-        "sameAs": "https://licindia.in"
-      },
-      "jobLocation": {
-        "@type": "Place",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "All India / Central",
-          "addressRegion": "All India / Central",
-          "addressCountry": "IN"
-        }
-      },
-      "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form"
-    },
-    {
-      "@context": "https://schema.org/",
-      "@type": "JobPosting",
-      "title": "Rise to the Challenge! Join Islamabad Police Apply Now: Npftas.pk #joinIslamabadPolice #Recruitment2026",
-      "description": "<p>Official notification for Rise to the Challenge! Join Islamabad Police Apply Now: Npftas.pk #joinIslamabadPolice #Recruitment2026. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.</p>",
-      "identifier": {
-        "@type": "PropertyValue",
-        "name": "SARKARI NAUKAR BANEGA",
-        "value": "efd4d6112aa8"
-      },
-      "datePosted": "2026-11-30",
-      "validThrough": "2026-12-30T23:59:59+05:30",
-      "employmentType": "FULL_TIME",
-      "directApply": true,
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "Rise Recruitment Board",
-        "sameAs": "https://licindia.in"
       },
       "jobLocation": {
         "@type": "Place",
