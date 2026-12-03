@@ -1,17 +1,17 @@
 {
   "portal_brand": "SARKARI NAUKAR BANEGA",
-  "updated_at": "03 Dec 2026, 03:36:27 AM IST",
-  "last_2hr_sync_ist": "03 Dec 2026, 03:36:27 AM IST",
-  "last_2hr_sync_iso": "2026-12-03T03:36:12+05:30",
+  "updated_at": "03 Dec 2026, 05:35:06 AM IST",
+  "last_2hr_sync_ist": "03 Dec 2026, 05:35:06 AM IST",
+  "last_2hr_sync_iso": "2026-12-03T05:34:51+05:30",
   "window_days": 15,
   "pruned_posts_last_run": 8,
-  "unseen_auto_published_count": 1603,
+  "unseen_auto_published_count": 1612,
   "category_counts": {
-    "latest_jobs": 480,
+    "latest_jobs": 481,
     "results": 210,
-    "admit_cards": 512,
-    "answer_keys": 129,
-    "syllabus": 130,
+    "admit_cards": 517,
+    "answer_keys": 130,
+    "syllabus": 132,
     "admissions": 142
   },
   "trending_top_6": [
@@ -31,6 +31,15 @@
       "url": "https://apply.upessc.org/",
       "details": "Update: UPESSC has extended the last date for online application and fee payment for Advertisement No. 07/2026 (TGT) to 28 November 2026, and the last date for correction in the online application to 30 November 2026. The written examination dates (23 and 24 December 2026) and all other terms are unchanged.",
       "rushScore": 140,
+      "active": true
+    },
+    {
+      "id": "f7b466f29bb5",
+      "title": "MPSC Group C Notification 2026 Out, 16717 Vacancies, Exam Date, Apply Online Link @mpsconline.gov.in",
+      "sub": "Syllabus",
+      "url": "https://mpsc.gov.in",
+      "details": "Official notification for MPSC Group C Notification 2026 Out, 16717 Vacancies, Exam Date, Apply Online Link @mpsconline.gov.in. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.",
+      "rushScore": 125,
       "active": true
     },
     {
@@ -57,15 +66,6 @@
       "sub": "Result",
       "url": "https://ssc.gov.in",
       "details": "Official notification for Uttar Pradesh UPESSC UP Primary Teacher 2026 Exam City Details Out for 12405 Post. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.",
-      "rushScore": 125,
-      "active": true
-    },
-    {
-      "id": "f551dfb8eb2e",
-      "title": "Gujarat Police Recruitment: 12752 Vacancies Announced, Harsh Sanghavi Urges Youth to Start Preparing",
-      "sub": "Latest Jobs",
-      "url": "https://licindia.in",
-      "details": "Official notification for Gujarat Police Recruitment: 12752 Vacancies Announced, Harsh Sanghavi Urges Youth to Start Preparing. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.",
       "rushScore": 125,
       "active": true
     }
