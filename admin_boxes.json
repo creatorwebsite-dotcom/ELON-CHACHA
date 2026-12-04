@@ -1,18 +1,18 @@
 {
   "portal_brand": "SARKARI NAUKAR BANEGA",
-  "updated_at": "04 Dec 2026, 05:36:41 PM IST",
-  "last_2hr_sync_ist": "04 Dec 2026, 05:36:41 PM IST",
-  "last_2hr_sync_iso": "2026-12-04T17:36:26+05:30",
+  "updated_at": "05 Dec 2026, 12:18:49 AM IST",
+  "last_2hr_sync_ist": "05 Dec 2026, 12:18:49 AM IST",
+  "last_2hr_sync_iso": "2026-12-05T00:18:34+05:30",
   "window_days": 15,
-  "pruned_posts_last_run": 5,
-  "unseen_auto_published_count": 1757,
+  "pruned_posts_last_run": 232,
+  "unseen_auto_published_count": 1551,
   "category_counts": {
-    "latest_jobs": 517,
-    "results": 218,
-    "admit_cards": 556,
-    "answer_keys": 145,
-    "syllabus": 161,
-    "admissions": 160
+    "latest_jobs": 445,
+    "results": 195,
+    "admit_cards": 490,
+    "answer_keys": 129,
+    "syllabus": 147,
+    "admissions": 145
   },
   "trending_top_6": [
     {
@@ -31,6 +31,15 @@
       "url": "https://apply.upessc.org/",
       "details": "Update: UPESSC has extended the last date for online application and fee payment for Advertisement No. 07/2026 (TGT) to 28 November 2026, and the last date for correction in the online application to 30 November 2026. The written examination dates (23 and 24 December 2026) and all other terms are unchanged.",
       "rushScore": 140,
+      "active": true
+    },
+    {
+      "id": "83f33324ac7a",
+      "title": "Railway RRB ALP Recruitment 2026: 18,799 Posts Apply Online & Exam Pattern",
+      "sub": "Syllabus",
+      "url": "https://indianrailways.gov.in",
+      "details": "Official notification for Railway RRB ALP Recruitment 2026: 18,799 Posts Apply Online & Exam Pattern. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.",
+      "rushScore": 125,
       "active": true
     },
     {
@@ -59,15 +68,6 @@
       "details": "Official notification for GPRB Gujarat Police Constable Recruitment 2026 Out, 13152 Vacancies, Apply Online Link Active. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.",
       "rushScore": 125,
       "active": true
-    },
-    {
-      "id": "9b370390aa2f",
-      "title": "Uttar Pradesh UPESSC UP Primary Teacher 2026 Exam City Details Out for 12405 Post",
-      "sub": "Result",
-      "url": "https://ssc.gov.in",
-      "details": "Official notification for Uttar Pradesh UPESSC UP Primary Teacher 2026 Exam City Details Out for 12405 Post. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.",
-      "rushScore": 125,
-      "active": true
     }
   ],
   "standard_boxes": [
@@ -85,5 +85,5 @@
     "facebook": ""
   },
   "new_custom_boxes": [],
-  "last_trigger_source": "repository_dispatch"
+  "last_trigger_source": "schedule"
 }
