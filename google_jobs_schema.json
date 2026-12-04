@@ -513,6 +513,36 @@
     {
       "@context": "https://schema.org/",
       "@type": "JobPosting",
+      "title": "UPSC CDS 1 Online Form 2027 Kaise Bhare ¦¦ How to Fill UPSC CDS 1 Form 2027 ¦¦ UPSC CDS 1 Form Apply",
+      "description": "<p>Official notification for UPSC CDS 1 Online Form 2027 Kaise Bhare ¦¦ How to Fill UPSC CDS 1 Form 2027 ¦¦ UPSC CDS 1 Form Apply. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.</p>",
+      "identifier": {
+        "@type": "PropertyValue",
+        "name": "SARKARI NAUKAR BANEGA",
+        "value": "c7540decf71d"
+      },
+      "datePosted": "2026-12-03",
+      "validThrough": "2027-01-03T23:59:59+05:30",
+      "employmentType": "FULL_TIME",
+      "directApply": true,
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "UPSC Recruitment Board",
+        "sameAs": "https://upsc.gov.in"
+      },
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "All India / Central",
+          "addressRegion": "All India / Central",
+          "addressCountry": "IN"
+        }
+      },
+      "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form"
+    },
+    {
+      "@context": "https://schema.org/",
+      "@type": "JobPosting",
       "title": "Applications Invited for One Social Worker Vacancy in the Special Juvenile Police Unit.",
       "description": "<p>Official notification for Applications Invited for One Social Worker Vacancy in the Special Juvenile Police Unit.. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.</p>",
       "identifier": {
@@ -2282,36 +2312,6 @@
         "@type": "Organization",
         "name": "UPSC NDA / NA-I",
         "sameAs": "https://upsc.gov.in/whats-new"
-      },
-      "jobLocation": {
-        "@type": "Place",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "All India / Central",
-          "addressRegion": "All India / Central",
-          "addressCountry": "IN"
-        }
-      },
-      "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form"
-    },
-    {
-      "@context": "https://schema.org/",
-      "@type": "JobPosting",
-      "title": "UPSC NDA 1 First Online Form 2027",
-      "description": "<p>Post Title: UPSC NDA 1 First Online Form 2027\nOrganization / Board: UPSC NDA 1 First (All India / Central)\nCategory: Latest Jobs | Sector: Govt\nTotal Vacancy: Various Posts\nRelease Date: 02 Dec 2026 | Apply Start Date: 02 Dec 2026\nLast Date to Apply: As per Official Notice | Exam Date: 02 Dec 2026\nApplication Fee (Gen/OBC/EWS): General / BBC / EWS : 100/\nApplication Fee (SC/ST/PH): SC / ST : 0 /\nAge Limit: Minimum Age : 16.5 Year | Maximum Age : 19.5 Years\nQualification Summary: 02 December 2026 | 06:54 PM</p>",
-      "identifier": {
-        "@type": "PropertyValue",
-        "name": "SARKARI NAUKAR BANEGA",
-        "value": "508926fc91b2"
-      },
-      "datePosted": "2026-12-02",
-      "validThrough": "2027-01-02T23:59:59+05:30",
-      "employmentType": "FULL_TIME",
-      "directApply": true,
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "UPSC NDA 1 First",
-        "sameAs": "https://www.upsc.gov.in/home/"
       },
       "jobLocation": {
         "@type": "Place",
