@@ -1,18 +1,18 @@
 {
   "portal_brand": "SARKARI NAUKAR BANEGA",
-  "updated_at": "08 Dec 2026, 11:21:15 PM IST",
-  "last_2hr_sync_ist": "08 Dec 2026, 11:21:15 PM IST",
-  "last_2hr_sync_iso": "2026-12-08T23:21:01+05:30",
+  "updated_at": "09 Dec 2026, 08:52:48 AM IST",
+  "last_2hr_sync_ist": "09 Dec 2026, 08:52:48 AM IST",
+  "last_2hr_sync_iso": "2026-12-09T08:52:35+05:30",
   "window_days": 15,
-  "pruned_posts_last_run": 3,
-  "unseen_auto_published_count": 1556,
+  "pruned_posts_last_run": 162,
+  "unseen_auto_published_count": 1434,
   "category_counts": {
-    "latest_jobs": 418,
-    "results": 220,
-    "admit_cards": 461,
-    "answer_keys": 158,
-    "syllabus": 153,
-    "admissions": 146
+    "latest_jobs": 386,
+    "results": 204,
+    "admit_cards": 417,
+    "answer_keys": 157,
+    "syllabus": 136,
+    "admissions": 134
   },
   "trending_top_6": [
     {
@@ -61,12 +61,12 @@
       "active": true
     },
     {
-      "id": "cca56e416689",
-      "title": "GPRB Gujarat Police Constable Recruitment 2026 Out, 13152 Vacancies, Apply Online Link Active",
+      "id": "7b415813e388",
+      "title": "IBPS RRB 15th Officer Assistant Pre Admit Card 2026",
       "sub": "Admit Card",
-      "url": "https://licindia.in",
-      "details": "Official notification for GPRB Gujarat Police Constable Recruitment 2026 Out, 13152 Vacancies, Apply Online Link Active. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.",
-      "rushScore": 125,
+      "url": "https://ibpsreg.ibps.in/rrboaxvaug26/",
+      "details": "IBPS Rural Regional Bank (RRB) XV Recruitment 2026. Those candidates who are interested in this IBPS RRB 15th Office Assistant, Officer Scale I, Officer Scale II and Officer Scale III Examination can Download Admit Card. Read the notification for recruitment eligibility, post information, selection procedure, age limit, pay scale and all other information.",
+      "rushScore": 123,
       "active": true
     }
   ],
