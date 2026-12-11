@@ -1,18 +1,18 @@
 {
   "portal_brand": "SARKARI NAUKAR BANEGA",
-  "updated_at": "10 Dec 2026, 01:01:46 PM IST",
-  "last_2hr_sync_ist": "10 Dec 2026, 01:01:46 PM IST",
-  "last_2hr_sync_iso": "2026-12-10T13:01:29+05:30",
+  "updated_at": "11 Dec 2026, 06:46:52 AM IST",
+  "last_2hr_sync_ist": "11 Dec 2026, 06:46:52 AM IST",
+  "last_2hr_sync_iso": "2026-12-11T06:46:37+05:30",
   "window_days": 15,
-  "pruned_posts_last_run": 202,
-  "unseen_auto_published_count": 1330,
+  "pruned_posts_last_run": 118,
+  "unseen_auto_published_count": 1263,
   "category_counts": {
-    "latest_jobs": 356,
-    "results": 187,
-    "admit_cards": 365,
+    "latest_jobs": 341,
+    "results": 181,
+    "admit_cards": 329,
     "answer_keys": 161,
-    "syllabus": 129,
-    "admissions": 132
+    "syllabus": 122,
+    "admissions": 129
   },
   "trending_top_6": [
     {
@@ -21,15 +21,6 @@
       "sub": "Today Last Date",
       "url": "https://rrccr.com/",
       "details": "Railway Recruitment Cell (RRC-CR) , has released a notification on the official website for the recruitment of RRC CR Apprentice Posts. This recruitment is for 2861 positions. RRC Application Form has started on 03 November 2026 & the candidates can apply until 02 December 2026 . Candidates must check the complete details for RRC CR Apprentice Recruitment 2026. which has given below.",
-      "rushScore": 140,
-      "active": true
-    },
-    {
-      "id": "72e0bbf94048",
-      "title": "UPESSC 17735 Assistant Teacher Online Form 2026",
-      "sub": "Last Date Extended",
-      "url": "https://apply.upessc.org/",
-      "details": "Update: UPESSC has extended the last date for online application and fee payment for Advertisement No. 07/2026 (TGT) to 28 November 2026, and the last date for correction in the online application to 30 November 2026. The written examination dates (23 and 24 December 2026) and all other terms are unchanged.",
       "rushScore": 140,
       "active": true
     },
@@ -61,12 +52,21 @@
       "active": true
     },
     {
-      "id": "7b415813e388",
-      "title": "IBPS RRB 15th Officer Assistant Pre Admit Card 2026",
-      "sub": "Admit Card",
-      "url": "https://ibpsreg.ibps.in/rrboaxvaug26/",
-      "details": "IBPS Rural Regional Bank (RRB) XV Recruitment 2026. Those candidates who are interested in this IBPS RRB 15th Office Assistant, Officer Scale I, Officer Scale II and Officer Scale III Examination can Download Admit Card. Read the notification for recruitment eligibility, post information, selection procedure, age limit, pay scale and all other information.",
-      "rushScore": 123,
+      "id": "36b9bb7fea86",
+      "title": "SBI Specialist Officer SCO Online Form 2026 – Last Date Today",
+      "sub": "Today Last Date",
+      "url": "https://sbi.bank.in/documents/77530/57941334/20112026_Final_ADV_CRPD_SCO_2026-27_31.pdf/30ed8874-9669-c1eb-17bd-e8e4dfe534bb?t=1795161793708",
+      "details": "Application Fee For General, OBC, EWS : ₹ 750/- For SC / ST, PwBD : ₹ 00/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet",
+      "rushScore": 122,
+      "active": true
+    },
+    {
+      "id": "0961575c6d11",
+      "title": "TELANGANA STATE LEVEL POLICE RECRUITMENT BOARD | 01 December 2026",
+      "sub": "Today Last Date",
+      "url": "https://licindia.in",
+      "details": "Official notification for TELANGANA STATE LEVEL POLICE RECRUITMENT BOARD | 01 December 2026. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.",
+      "rushScore": 122,
       "active": true
     }
   ],
