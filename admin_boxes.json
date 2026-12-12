@@ -1,18 +1,18 @@
 {
   "portal_brand": "SARKARI NAUKAR BANEGA",
-  "updated_at": "11 Dec 2026, 11:18:10 PM IST",
-  "last_2hr_sync_ist": "11 Dec 2026, 11:18:10 PM IST",
-  "last_2hr_sync_iso": "2026-12-11T23:17:59+05:30",
+  "updated_at": "12 Dec 2026, 02:48:47 PM IST",
+  "last_2hr_sync_ist": "12 Dec 2026, 02:48:47 PM IST",
+  "last_2hr_sync_iso": "2026-12-12T14:48:36+05:30",
   "window_days": 15,
-  "pruned_posts_last_run": 74,
-  "unseen_auto_published_count": 1265,
+  "pruned_posts_last_run": 365,
+  "unseen_auto_published_count": 947,
   "category_counts": {
-    "latest_jobs": 333,
-    "results": 186,
-    "admit_cards": 328,
-    "answer_keys": 166,
-    "syllabus": 127,
-    "admissions": 125
+    "latest_jobs": 241,
+    "results": 141,
+    "admit_cards": 235,
+    "answer_keys": 139,
+    "syllabus": 105,
+    "admissions": 86
   },
   "trending_top_6": [
     {
@@ -52,20 +52,20 @@
       "active": true
     },
     {
+      "id": "2738163df341",
+      "title": "CTET 12th Dec 2026 Answer Key CDP Paper-02 by Himanshi Singh",
+      "sub": "Today Last Date",
+      "url": "https://ctet.nic.in",
+      "details": "Official notification for CTET 12th Dec 2026 Answer Key CDP Paper-02 by Himanshi Singh. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.",
+      "rushScore": 122,
+      "active": true
+    },
+    {
       "id": "36b9bb7fea86",
       "title": "SBI Specialist Officer SCO Online Form 2026 – Last Date Today",
       "sub": "Today Last Date",
       "url": "https://sbi.bank.in/documents/77530/57941334/20112026_Final_ADV_CRPD_SCO_2026-27_31.pdf/30ed8874-9669-c1eb-17bd-e8e4dfe534bb?t=1795161793708",
       "details": "Application Fee For General, OBC, EWS : ₹ 750/- For SC / ST, PwBD : ₹ 00/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet",
-      "rushScore": 122,
-      "active": true
-    },
-    {
-      "id": "0961575c6d11",
-      "title": "TELANGANA STATE LEVEL POLICE RECRUITMENT BOARD | 01 December 2026",
-      "sub": "Today Last Date",
-      "url": "https://licindia.in",
-      "details": "Official notification for TELANGANA STATE LEVEL POLICE RECRUITMENT BOARD | 01 December 2026. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.",
       "rushScore": 122,
       "active": true
     }
