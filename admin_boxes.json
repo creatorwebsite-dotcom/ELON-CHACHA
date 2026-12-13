@@ -1,18 +1,18 @@
 {
   "portal_brand": "SARKARI NAUKAR BANEGA",
-  "updated_at": "13 Dec 2026, 07:22:52 AM IST",
-  "last_2hr_sync_ist": "13 Dec 2026, 07:22:52 AM IST",
-  "last_2hr_sync_iso": "2026-12-13T07:22:30+05:30",
+  "updated_at": "13 Dec 2026, 09:13:57 PM IST",
+  "last_2hr_sync_ist": "13 Dec 2026, 09:13:57 PM IST",
+  "last_2hr_sync_iso": "2026-12-13T21:13:44+05:30",
   "window_days": 15,
-  "pruned_posts_last_run": 169,
-  "unseen_auto_published_count": 830,
+  "pruned_posts_last_run": 6,
+  "unseen_auto_published_count": 885,
   "category_counts": {
-    "latest_jobs": 210,
-    "results": 134,
-    "admit_cards": 203,
-    "answer_keys": 124,
-    "syllabus": 89,
-    "admissions": 70
+    "latest_jobs": 222,
+    "results": 141,
+    "admit_cards": 211,
+    "answer_keys": 138,
+    "syllabus": 99,
+    "admissions": 74
   },
   "trending_top_6": [
     {
@@ -22,6 +22,15 @@
       "url": "https://indianrailways.gov.in",
       "details": "Official notification for Railway RRB ALP Recruitment 2026: 18,799 Posts Apply Online & Exam Pattern. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.",
       "rushScore": 125,
+      "active": true
+    },
+    {
+      "id": "986df97730cd",
+      "title": "CTET Answer Key 13 December 2026 Shift 1: Free PDF Guide",
+      "sub": "Today Last Date",
+      "url": "https://ctet.nic.in",
+      "details": "Official notification for CTET Answer Key 13 December 2026 Shift 1: Free PDF Guide. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.",
+      "rushScore": 122,
       "active": true
     },
     {
@@ -57,15 +66,6 @@
       "sub": "Admit Card",
       "url": "https://www.tgprb.in/applive/login",
       "details": "The Telangana State Level Police Recruitment Board (TGPRB) will release the Telangana Police Constable Hall Ticket 2026 on 12 December 2026 at 8:00 AM. Candidates who have successfully applied for 7,112 Police Constable and equivalent posts under Notification No. 189/Rect./Rect-2/2026 can download their hall tickets from the official website, tgprb.in.",
-      "rushScore": 118,
-      "active": true
-    },
-    {
-      "id": "654e57cd013d",
-      "title": "IBPS RRB PO Prelims Result 2026 Out",
-      "sub": "Result",
-      "url": "https://ibpsreg.ibps.in/rrbxvaug26/resopcla_dec26/login.php?appid=6755cebf3df3eeb9aeb3ee39c0173a02",
-      "details": "The Institute of Banking Personnel Selection (IBPS) has released the IBPS RRB PO Prelims Result 2026 on 11 December 2026. Candidates who appeared for the Officer Scale I Preliminary Examination under CRP RRBs-XV can check their qualifying status through the official website, ibps.in.",
       "rushScore": 118,
       "active": true
     }
