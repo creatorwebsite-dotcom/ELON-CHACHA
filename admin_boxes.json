@@ -1,18 +1,18 @@
 {
   "portal_brand": "SARKARI NAUKAR BANEGA",
-  "updated_at": "14 Dec 2026, 11:43:18 AM IST",
-  "last_2hr_sync_ist": "14 Dec 2026, 11:43:18 AM IST",
-  "last_2hr_sync_iso": "2026-12-14T11:43:05+05:30",
+  "updated_at": "15 Dec 2026, 10:10:22 AM IST",
+  "last_2hr_sync_ist": "15 Dec 2026, 10:10:22 AM IST",
+  "last_2hr_sync_iso": "2026-12-15T10:10:12+05:30",
   "window_days": 15,
-  "pruned_posts_last_run": 7,
-  "unseen_auto_published_count": 935,
+  "pruned_posts_last_run": 5,
+  "unseen_auto_published_count": 998,
   "category_counts": {
-    "latest_jobs": 234,
-    "results": 145,
-    "admit_cards": 220,
-    "answer_keys": 148,
-    "syllabus": 109,
-    "admissions": 79
+    "latest_jobs": 248,
+    "results": 157,
+    "admit_cards": 232,
+    "answer_keys": 160,
+    "syllabus": 116,
+    "admissions": 85
   },
   "trending_top_6": [
     {
@@ -27,6 +27,15 @@
     {
       "id": "5a9f737a0643",
       "title": "Gujarat Police 13,152 Various Posts Online Form 2026",
+      "sub": "Closing Soon",
+      "url": "https://ojas.gujarat.gov.in/ojas1/AdvtDetailFiles/GPRB_202627_1.pdf",
+      "details": "GPRB Quick Summary 2026 · 13,152 Posts COMPANY NAME Gujarat Police Recruitment Board POST NAME Police Constable, Motor Transport Supervisor and More QUALIFICATION Any Bachelors Degree, 12TH VACANCY 13,152 Posts LAST DATE 16-12-2026",
+      "rushScore": 125,
+      "active": true
+    },
+    {
+      "id": "540a0045903c",
+      "title": "1 DAY LEFT Gujarat Police 13,152 Various Posts Online Form 2026",
       "sub": "Closing Soon",
       "url": "https://ojas.gujarat.gov.in/ojas1/AdvtDetailFiles/GPRB_202627_1.pdf",
       "details": "GPRB Quick Summary 2026 · 13,152 Posts COMPANY NAME Gujarat Police Recruitment Board POST NAME Police Constable, Motor Transport Supervisor and More QUALIFICATION Any Bachelors Degree, 12TH VACANCY 13,152 Posts LAST DATE 16-12-2026",
@@ -57,15 +66,6 @@
       "sub": "Today Last Date",
       "url": "https://ctet.nic.in",
       "details": "Official notification for CTET 12th Dec 2026 Answer Key CDP Paper-02 by Himanshi Singh. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.",
-      "rushScore": 122,
-      "active": true
-    },
-    {
-      "id": "36b9bb7fea86",
-      "title": "SBI Specialist Officer SCO Online Form 2026 – Last Date Today",
-      "sub": "Today Last Date",
-      "url": "https://sbi.bank.in/documents/77530/57941334/20112026_Final_ADV_CRPD_SCO_2026-27_31.pdf/30ed8874-9669-c1eb-17bd-e8e4dfe534bb?t=1795161793708",
-      "details": "Application Fee For General, OBC, EWS : ₹ 750/- For SC / ST, PwBD : ₹ 00/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet",
       "rushScore": 122,
       "active": true
     }
