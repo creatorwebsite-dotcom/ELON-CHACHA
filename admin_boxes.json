@@ -1,18 +1,18 @@
 {
   "portal_brand": "SARKARI NAUKAR BANEGA",
-  "updated_at": "17 Dec 2026, 03:42:14 AM IST",
-  "last_2hr_sync_ist": "17 Dec 2026, 03:42:14 AM IST",
-  "last_2hr_sync_iso": "2026-12-17T03:41:36+05:30",
+  "updated_at": "17 Dec 2026, 10:27:22 AM IST",
+  "last_2hr_sync_ist": "17 Dec 2026, 10:27:22 AM IST",
+  "last_2hr_sync_iso": "2026-12-17T10:27:07+05:30",
   "window_days": 15,
-  "pruned_posts_last_run": 127,
-  "unseen_auto_published_count": 932,
+  "pruned_posts_last_run": 86,
+  "unseen_auto_published_count": 893,
   "category_counts": {
-    "latest_jobs": 216,
-    "results": 174,
-    "admit_cards": 218,
-    "answer_keys": 161,
-    "syllabus": 91,
-    "admissions": 72
+    "latest_jobs": 198,
+    "results": 164,
+    "admit_cards": 217,
+    "answer_keys": 159,
+    "syllabus": 85,
+    "admissions": 70
   },
   "trending_top_6": [
     {
@@ -22,6 +22,15 @@
       "url": "https://ojas.gujarat.gov.in/ojas1/AdvtDetailFiles/GPRB_202627_1.pdf",
       "details": "GPRB Quick Summary 2026 · 13,152 Posts COMPANY NAME Gujarat Police Recruitment Board POST NAME Police Constable, Motor Transport Supervisor and More QUALIFICATION Any Bachelors Degree, 12TH VACANCY 13,152 Posts LAST DATE 16-12-2026",
       "rushScore": 147,
+      "active": true
+    },
+    {
+      "id": "f7302489a0cd",
+      "title": "RRB ALP Final Result 2026",
+      "sub": "Result",
+      "url": "https://rrb.indianrailways.gov.in/-/image/1797429230758CBAT_result_CEN.pdf/examsDocuments",
+      "details": "The Railway Recruitment Boards (RRBs) have released the RRB ALP Final Result 2026 on 16 December 2026 for the recruitment of 10,970 Assistant Loco Pilot (ALP) vacancies under CEN 01/2025. Candidates who appeared for the Computer Based Aptitude Test (CBAT) conducted on 30 October and 12 November 2026 can check their results through the respective official RRB websites.",
+      "rushScore": 125,
       "active": true
     },
     {
@@ -58,15 +67,6 @@
       "url": "https://rrb.digialm.com//EForms/configuredHtml/33128/97789/login.html",
       "details": "Indian Railway Railway Recruitment Board RRB Assistant Loco Pilot ALP CEN 01/2025. Those candidates who are Enrolled in this Railway RRB CEN 01/2025 can Download Result. Read the notification for RRB Assistant Loco Pilot ALP CEN 01/2025 eligibility, post information, selection procedure, Details, age limit, pay scale and all other information.",
       "rushScore": 123,
-      "active": true
-    },
-    {
-      "id": "986df97730cd",
-      "title": "CTET Answer Key 13 December 2026 Shift 1: Free PDF Guide",
-      "sub": "Today Last Date",
-      "url": "https://ctet.nic.in",
-      "details": "Official notification for CTET Answer Key 13 December 2026 Shift 1: Free PDF Guide. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.",
-      "rushScore": 122,
       "active": true
     }
   ],
