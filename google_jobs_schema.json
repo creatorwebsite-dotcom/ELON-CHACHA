@@ -122,6 +122,36 @@
     {
       "@context": "https://schema.org/",
       "@type": "JobPosting",
+      "title": "Indian Navy 10+2 B.Tech Entry July 2027 Online Form 2026",
+      "description": "<p>Join Indian Navy (Nausena Bharti) Are Released the 10+2 B.Tech Cadet Entry Scheme Course July 2027 Exam Notification. The candidates who are eligible for this recruitment can apply online from 18/12/2026 to 11/01/2027 , For information like selection process, exam syllabus and other related information read the advertisement only and apply</p>",
+      "identifier": {
+        "@type": "PropertyValue",
+        "name": "SARKARI NAUKAR BANEGA",
+        "value": "9fe7bf33b065"
+      },
+      "datePosted": "2026-12-18",
+      "validThrough": "2027-01-11T23:59:59+05:30",
+      "employmentType": "FULL_TIME",
+      "directApply": true,
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "Indian Navy 10+2 B.Tech Entry July 2027",
+        "sameAs": "https://www.joinindiannavy.gov.in/"
+      },
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "All India / Central",
+          "addressRegion": "All India / Central",
+          "addressCountry": "IN"
+        }
+      },
+      "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form"
+    },
+    {
+      "@context": "https://schema.org/",
+      "@type": "JobPosting",
       "title": "Bengal SSC recruitment hits fresh hurdle as Supreme Court order halts counselling",
       "description": "<p>Official notification for Bengal SSC recruitment hits fresh hurdle as Supreme Court order halts counselling. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.</p>",
       "identifier": {
@@ -2282,36 +2312,6 @@
       "hiringOrganization": {
         "@type": "Organization",
         "name": "Direct Recruitment Board",
-        "sameAs": "https://indiapostgdsonline.gov.in"
-      },
-      "jobLocation": {
-        "@type": "Place",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "All India / Central",
-          "addressRegion": "All India / Central",
-          "addressCountry": "IN"
-        }
-      },
-      "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form"
-    },
-    {
-      "@context": "https://schema.org/",
-      "@type": "JobPosting",
-      "title": "Exim Bank Recruitment 2026: Last date to apply for Management Trainee and Manager posts extended..",
-      "description": "<p>Official notification for Exim Bank Recruitment 2026: Last date to apply for Management Trainee and Manager posts extended... Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.</p>",
-      "identifier": {
-        "@type": "PropertyValue",
-        "name": "SARKARI NAUKAR BANEGA",
-        "value": "effa2cd0e31a"
-      },
-      "datePosted": "2026-12-14",
-      "validThrough": "2027-01-13T23:59:59+05:30",
-      "employmentType": "FULL_TIME",
-      "directApply": true,
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "Exim Recruitment Board",
         "sameAs": "https://indiapostgdsonline.gov.in"
       },
       "jobLocation": {

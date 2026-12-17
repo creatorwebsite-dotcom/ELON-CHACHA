@@ -1,18 +1,18 @@
 {
   "portal_brand": "SARKARI NAUKAR BANEGA",
-  "updated_at": "18 Dec 2026, 12:27:32 AM IST",
-  "last_2hr_sync_ist": "18 Dec 2026, 12:27:32 AM IST",
-  "last_2hr_sync_iso": "2026-12-18T00:27:18+05:30",
+  "updated_at": "18 Dec 2026, 05:03:04 AM IST",
+  "last_2hr_sync_ist": "18 Dec 2026, 05:03:04 AM IST",
+  "last_2hr_sync_iso": "2026-12-18T05:02:48+05:30",
   "window_days": 15,
-  "pruned_posts_last_run": 5,
-  "unseen_auto_published_count": 983,
+  "pruned_posts_last_run": 7,
+  "unseen_auto_published_count": 1002,
   "category_counts": {
-    "latest_jobs": 215,
-    "results": 194,
-    "admit_cards": 235,
+    "latest_jobs": 219,
+    "results": 203,
+    "admit_cards": 240,
     "answer_keys": 168,
     "syllabus": 98,
-    "admissions": 73
+    "admissions": 74
   },
   "trending_top_6": [
     {
@@ -61,11 +61,11 @@
       "active": true
     },
     {
-      "id": "cab8dfe91316",
-      "title": "RRB Railway ALP Assistant Loco Pilot CBAT Result 2026",
+      "id": "7dc3b203ec30",
+      "title": "IBPS Clerk 16th Pre Result 2026",
       "sub": "Result",
-      "url": "https://rrb.digialm.com//EForms/configuredHtml/33128/97789/login.html",
-      "details": "Indian Railway Railway Recruitment Board RRB Assistant Loco Pilot ALP CEN 01/2025. Those candidates who are Enrolled in this Railway RRB CEN 01/2025 can Download Result. Read the notification for RRB Assistant Loco Pilot ALP CEN 01/2025 eligibility, post information, selection procedure, Details, age limit, pay scale and all other information.",
+      "url": "https://ibpsreg.ibps.in/csaxvijul26/opresta_decr26/login.php?appid=de18468dfe13a1be466a9b57ee91ea3d",
+      "details": "IBPS Released the Notification for Common Recruitment Process Clerks in Participating Banks XVI Exam 2026. Those candidates who are Enrolled in this IBPS Clerk CRP CSA 16th Examination can Check Pre Result. Read the Common Recruitment Process Clerks in Participating Banks notification for recruitment eligibility, post information, selection procedure, age limit, pay scale and all other information.",
       "rushScore": 123,
       "active": true
     }
