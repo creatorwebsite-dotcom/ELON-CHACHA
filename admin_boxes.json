@@ -1,18 +1,18 @@
 {
   "portal_brand": "SARKARI NAUKAR BANEGA",
-  "updated_at": "18 Dec 2026, 05:40:49 PM IST",
-  "last_2hr_sync_ist": "18 Dec 2026, 05:40:49 PM IST",
-  "last_2hr_sync_iso": "2026-12-18T17:40:36+05:30",
+  "updated_at": "19 Dec 2026, 12:14:36 AM IST",
+  "last_2hr_sync_ist": "19 Dec 2026, 12:14:36 AM IST",
+  "last_2hr_sync_iso": "2026-12-19T00:14:23+05:30",
   "window_days": 15,
-  "pruned_posts_last_run": 3,
-  "unseen_auto_published_count": 1050,
+  "pruned_posts_last_run": 39,
+  "unseen_auto_published_count": 1048,
   "category_counts": {
-    "latest_jobs": 223,
-    "results": 220,
-    "admit_cards": 252,
-    "answer_keys": 175,
-    "syllabus": 105,
-    "admissions": 75
+    "latest_jobs": 225,
+    "results": 231,
+    "admit_cards": 251,
+    "answer_keys": 170,
+    "syllabus": 100,
+    "admissions": 71
   },
   "trending_top_6": [
     {
@@ -22,6 +22,15 @@
       "url": "https://ojas.gujarat.gov.in/ojas1/AdvtDetailFiles/GPRB_202627_1.pdf",
       "details": "GPRB Quick Summary 2026 · 13,152 Posts COMPANY NAME Gujarat Police Recruitment Board POST NAME Police Constable, Motor Transport Supervisor and More QUALIFICATION Any Bachelors Degree, 12TH VACANCY 13,152 Posts LAST DATE 16-12-2026",
       "rushScore": 147,
+      "active": true
+    },
+    {
+      "id": "c533ba3dbbd0",
+      "title": "RRB Group D Vacancy 2026-27 (OUT): 35,600 Posts Approved, Check Post-Wise Vacancy Details Here",
+      "sub": "Latest Jobs",
+      "url": "https://indianrailways.gov.in",
+      "details": "Official notification for RRB Group D Vacancy 2026-27 (OUT): 35,600 Posts Approved, Check Post-Wise Vacancy Details Here. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.",
+      "rushScore": 125,
       "active": true
     },
     {
@@ -58,15 +67,6 @@
       "url": "https://ojas.gujarat.gov.in/ojas1/AdvtDetailFiles/GPRB_202627_1.pdf",
       "details": "GPRB Quick Summary 2026 · 13,152 Posts COMPANY NAME Gujarat Police Recruitment Board POST NAME Police Constable, Motor Transport Supervisor and More QUALIFICATION Any Bachelors Degree, 12TH VACANCY 13,152 Posts LAST DATE 16-12-2026",
       "rushScore": 125,
-      "active": true
-    },
-    {
-      "id": "7dc3b203ec30",
-      "title": "IBPS Clerk 16th Pre Result 2026",
-      "sub": "Result",
-      "url": "https://ibpsreg.ibps.in/csaxvijul26/opresta_decr26/login.php?appid=de18468dfe13a1be466a9b57ee91ea3d",
-      "details": "IBPS Released the Notification for Common Recruitment Process Clerks in Participating Banks XVI Exam 2026. Those candidates who are Enrolled in this IBPS Clerk CRP CSA 16th Examination can Check Pre Result. Read the Common Recruitment Process Clerks in Participating Banks notification for recruitment eligibility, post information, selection procedure, age limit, pay scale and all other information.",
-      "rushScore": 123,
       "active": true
     }
   ],
