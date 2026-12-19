@@ -1,17 +1,17 @@
 {
   "portal_brand": "SARKARI NAUKAR BANEGA",
-  "updated_at": "19 Dec 2026, 04:57:55 AM IST",
-  "last_2hr_sync_ist": "19 Dec 2026, 04:57:55 AM IST",
-  "last_2hr_sync_iso": "2026-12-19T04:57:38+05:30",
+  "updated_at": "19 Dec 2026, 09:40:47 AM IST",
+  "last_2hr_sync_ist": "19 Dec 2026, 09:40:47 AM IST",
+  "last_2hr_sync_iso": "2026-12-19T09:40:31+05:30",
   "window_days": 15,
-  "pruned_posts_last_run": 87,
-  "unseen_auto_published_count": 975,
+  "pruned_posts_last_run": 5,
+  "unseen_auto_published_count": 989,
   "category_counts": {
-    "latest_jobs": 208,
-    "results": 223,
-    "admit_cards": 240,
-    "answer_keys": 150,
-    "syllabus": 91,
+    "latest_jobs": 215,
+    "results": 225,
+    "admit_cards": 242,
+    "answer_keys": 151,
+    "syllabus": 93,
     "admissions": 63
   },
   "trending_top_6": [
@@ -43,6 +43,15 @@
       "active": true
     },
     {
+      "id": "9367cc54559a",
+      "title": "RRB Group D Vacancy 2026 🔥 Railway Group D 35,600 Posts! बड़ी खुशखबरी | Gagan Pratap Sir",
+      "sub": "Latest Jobs",
+      "url": "https://indianrailways.gov.in",
+      "details": "Official notification for RRB Group D Vacancy 2026 🔥 Railway Group D 35,600 Posts! बड़ी खुशखबरी | Gagan Pratap Sir. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.",
+      "rushScore": 125,
+      "active": true
+    },
+    {
       "id": "f7302489a0cd",
       "title": "RRB ALP Final Result 2026",
       "sub": "Result",
@@ -54,15 +63,6 @@
     {
       "id": "09acfc1f1729",
       "title": "2 DAYS LEFT Gujarat Police 13,152 Various Posts Online Form 2026",
-      "sub": "Today Last Date",
-      "url": "https://ojas.gujarat.gov.in/ojas1/AdvtDetailFiles/GPRB_202627_1.pdf",
-      "details": "GPRB Quick Summary 2026 · 13,152 Posts COMPANY NAME Gujarat Police Recruitment Board POST NAME Police Constable, Motor Transport Supervisor and More QUALIFICATION Any Bachelors Degree, 12TH VACANCY 13,152 Posts LAST DATE 16-12-2026",
-      "rushScore": 125,
-      "active": true
-    },
-    {
-      "id": "5a9f737a0643",
-      "title": "Gujarat Police 13,152 Various Posts Online Form 2026",
       "sub": "Today Last Date",
       "url": "https://ojas.gujarat.gov.in/ojas1/AdvtDetailFiles/GPRB_202627_1.pdf",
       "details": "GPRB Quick Summary 2026 · 13,152 Posts COMPANY NAME Gujarat Police Recruitment Board POST NAME Police Constable, Motor Transport Supervisor and More QUALIFICATION Any Bachelors Degree, 12TH VACANCY 13,152 Posts LAST DATE 16-12-2026",
