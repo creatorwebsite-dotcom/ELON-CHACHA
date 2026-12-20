@@ -124,6 +124,97 @@
     {
       "@context": "https://schema.org/",
       "@type": "JobPosting",
+      "title": "Sub-Divisional Magistrate Office, Pachora Police Patil Online Form 2026 (35 Vacancy)",
+      "description": "<p>Office of the Sub-Divisional Magistrate, Pachora Division, Pachora, District Jalgaon (Sub-Divisional Magistrate Office, Pachora), Maharashtra, has invited applications for 35 posts of Police Patil under Advt No. 02/2026. The online application is open from 21 December 2026 to 4 January 2027.</p>",
+      "identifier": {
+        "@type": "PropertyValue",
+        "name": "SARKARI NAUKAR BANEGA",
+        "value": "d00896daeba5"
+      },
+      "datePosted": "2026-12-21",
+      "validThrough": "2027-01-04T23:59:59+05:30",
+      "employmentType": "FULL_TIME",
+      "directApply": true,
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "Sub-Divisional Magistrate Office, Pachora Police Patil",
+        "sameAs": "https://jalgaonpp.recruitonline.in"
+      },
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "All India / Central",
+          "addressRegion": "All India / Central",
+          "addressCountry": "IN"
+        }
+      },
+      "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form",
+      "totalJobOpenings": 35
+    },
+    {
+      "@context": "https://schema.org/",
+      "@type": "JobPosting",
+      "title": "91.51% Turnout For Police Constable Recruitment Test",
+      "description": "<p>Official notification for 91.51% Turnout For Police Constable Recruitment Test. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.</p>",
+      "identifier": {
+        "@type": "PropertyValue",
+        "name": "SARKARI NAUKAR BANEGA",
+        "value": "32ffa0c23421"
+      },
+      "datePosted": "2026-12-20",
+      "validThrough": "2027-01-20T23:59:59+05:30",
+      "employmentType": "FULL_TIME",
+      "directApply": true,
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "91.51% Recruitment Board",
+        "sameAs": "https://licindia.in"
+      },
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "All India / Central",
+          "addressRegion": "All India / Central",
+          "addressCountry": "IN"
+        }
+      },
+      "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form"
+    },
+    {
+      "@context": "https://schema.org/",
+      "@type": "JobPosting",
+      "title": "AIIMS New Delhi Stem Cell Facility Project Research Scientist-I Recruitment 2026",
+      "description": "<p>Official notification for AIIMS New Delhi Stem Cell Facility Project Research Scientist-I Recruitment 2026. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.</p>",
+      "identifier": {
+        "@type": "PropertyValue",
+        "name": "SARKARI NAUKAR BANEGA",
+        "value": "8f178352fdda"
+      },
+      "datePosted": "2026-12-20",
+      "validThrough": "2027-01-20T23:59:59+05:30",
+      "employmentType": "FULL_TIME",
+      "directApply": true,
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "AIIMS Recruitment Board",
+        "sameAs": "https://aiimsexams.ac.in"
+      },
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "All India / Central",
+          "addressRegion": "All India / Central",
+          "addressCountry": "IN"
+        }
+      },
+      "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form"
+    },
+    {
+      "@context": "https://schema.org/",
+      "@type": "JobPosting",
       "title": "BEL Senior Assistant Engineer Online Form 2026 (33 Vacancy)",
       "description": "<p>BEL Recruitment 2026 offers 33 Senior Assistant Engineer posts in the Military Communication SBU of the Bengaluru Complex of Bharat Electronics Limited, on a fixed tenure of 5 years, extendable up to 2 years. Applicants need a BE/B.Tech in Electronics &amp; Communication and at least one year of relevant experience. The pay scale is 30,000-3%-1,20,000, and online registration runs from 9 December to 29 December 2026.</p>",
       "identifier": {
@@ -608,6 +699,36 @@
     {
       "@context": "https://schema.org/",
       "@type": "JobPosting",
+      "title": "Railway Group D New Vacancy 2026 Group D Notification Out RRB Group D New Vacancy 2026 Rakesh Sir",
+      "description": "<p>Official notification for Railway Group D New Vacancy 2026 Group D Notification Out RRB Group D New Vacancy 2026 Rakesh Sir. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.</p>",
+      "identifier": {
+        "@type": "PropertyValue",
+        "name": "SARKARI NAUKAR BANEGA",
+        "value": "ba50d5c175ef"
+      },
+      "datePosted": "2026-12-19",
+      "validThrough": "2027-01-20T23:59:59+05:30",
+      "employmentType": "FULL_TIME",
+      "directApply": true,
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "Railway Recruitment Board",
+        "sameAs": "https://indianrailways.gov.in"
+      },
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "All India / Central",
+          "addressRegion": "All India / Central",
+          "addressCountry": "IN"
+        }
+      },
+      "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form"
+    },
+    {
+      "@context": "https://schema.org/",
+      "@type": "JobPosting",
       "title": "RRB Group D Notification 2026 | 35,600 पद 🔥 | Eligibility, Age | RRB Group D New Vacancy 2026",
       "description": "<p>Official notification for RRB Group D Notification 2026 | 35,600 पद 🔥 | Eligibility, Age | RRB Group D New Vacancy 2026. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.</p>",
       "identifier": {
@@ -653,6 +774,36 @@
         "@type": "Organization",
         "name": "SBI Recruitment Board",
         "sameAs": "https://sbi.co.in/web/careers"
+      },
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "All India / Central",
+          "addressRegion": "All India / Central",
+          "addressCountry": "IN"
+        }
+      },
+      "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form"
+    },
+    {
+      "@context": "https://schema.org/",
+      "@type": "JobPosting",
+      "title": "Recruitment of Financial Literacy Counselor on contractual basis 27-12",
+      "description": "<p>Official notification for Recruitment of Financial Literacy Counselor on contractual basis 27-12. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.</p>",
+      "identifier": {
+        "@type": "PropertyValue",
+        "name": "SARKARI NAUKAR BANEGA",
+        "value": "cc20a5808b15"
+      },
+      "datePosted": "2026-12-19",
+      "validThrough": "2027-01-20T23:59:59+05:30",
+      "employmentType": "FULL_TIME",
+      "directApply": true,
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "Recruitment Recruitment Board",
+        "sameAs": "https://ssc.gov.in"
       },
       "jobLocation": {
         "@type": "Place",
@@ -937,6 +1088,36 @@
       },
       "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form",
       "totalJobOpenings": 136
+    },
+    {
+      "@context": "https://schema.org/",
+      "@type": "JobPosting",
+      "title": "Recruitment of General Manager-IT and Assistant General Manager-HR in National Housing Bank on Deputation Basis.",
+      "description": "<p>Official notification for Recruitment of General Manager-IT and Assistant General Manager-HR in National Housing Bank on Deputation Basis.. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.</p>",
+      "identifier": {
+        "@type": "PropertyValue",
+        "name": "SARKARI NAUKAR BANEGA",
+        "value": "c8c389dab469"
+      },
+      "datePosted": "2026-12-18",
+      "validThrough": "2027-01-20T23:59:59+05:30",
+      "employmentType": "FULL_TIME",
+      "directApply": true,
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "Recruitment Recruitment Board",
+        "sameAs": "https://ssc.gov.in"
+      },
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "All India / Central",
+          "addressRegion": "All India / Central",
+          "addressCountry": "IN"
+        }
+      },
+      "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form"
     },
     {
       "@context": "https://schema.org/",
@@ -2136,187 +2317,6 @@
         "@type": "Organization",
         "name": "Govt Recruitment Board",
         "sameAs": "https://licindia.in"
-      },
-      "jobLocation": {
-        "@type": "Place",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "All India / Central",
-          "addressRegion": "All India / Central",
-          "addressCountry": "IN"
-        }
-      },
-      "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form"
-    },
-    {
-      "@context": "https://schema.org/",
-      "@type": "JobPosting",
-      "title": "Recruitment of Clerk (Junior Officer), Assistant Branch Manager & Assistant Manager-IT",
-      "description": "<p>Official notification for Recruitment of Clerk (Junior Officer), Assistant Branch Manager &amp; Assistant Manager-IT. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.</p>",
-      "identifier": {
-        "@type": "PropertyValue",
-        "name": "SARKARI NAUKAR BANEGA",
-        "value": "69ddceefc1ff"
-      },
-      "datePosted": "2026-12-17",
-      "validThrough": "2027-01-17T23:59:59+05:30",
-      "employmentType": "FULL_TIME",
-      "directApply": true,
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "Recruitment Recruitment Board",
-        "sameAs": "https://ssc.gov.in"
-      },
-      "jobLocation": {
-        "@type": "Place",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "All India / Central",
-          "addressRegion": "All India / Central",
-          "addressCountry": "IN"
-        }
-      },
-      "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form"
-    },
-    {
-      "@context": "https://schema.org/",
-      "@type": "JobPosting",
-      "title": "RAILWAY RECRUITMENT BOARD : AHMEDABAD CEN 01/2025 ALP CBAT CUT OFF MARKS (out of 100 as calculated as 70% of CBT2 marks plus 30%",
-      "description": "<p>Official notification for RAILWAY RECRUITMENT BOARD : AHMEDABAD CEN 01/2025 ALP CBAT CUT OFF MARKS (out of 100 as calculated as 70% of CBT2 marks plus 30%. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.</p>",
-      "identifier": {
-        "@type": "PropertyValue",
-        "name": "SARKARI NAUKAR BANEGA",
-        "value": "d19c835316ba"
-      },
-      "datePosted": "2026-12-17",
-      "validThrough": "2027-01-16T23:59:59+05:30",
-      "employmentType": "FULL_TIME",
-      "directApply": true,
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "RAILWAY Recruitment Board",
-        "sameAs": "https://indianrailways.gov.in"
-      },
-      "jobLocation": {
-        "@type": "Place",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "All India / Central",
-          "addressRegion": "All India / Central",
-          "addressCountry": "IN"
-        }
-      },
-      "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form"
-    },
-    {
-      "@context": "https://schema.org/",
-      "@type": "JobPosting",
-      "title": "RAILWAY RECRUITMENT BOARD : PATNA CEN 01/2025 ALP CBAT CUT OFF MARKS (out of 100 as calculated as 70% of CBT2 marks plus 30% of",
-      "description": "<p>Official notification for RAILWAY RECRUITMENT BOARD : PATNA CEN 01/2025 ALP CBAT CUT OFF MARKS (out of 100 as calculated as 70% of CBT2 marks plus 30% of. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.</p>",
-      "identifier": {
-        "@type": "PropertyValue",
-        "name": "SARKARI NAUKAR BANEGA",
-        "value": "f8cf3d0d1ab9"
-      },
-      "datePosted": "2026-12-17",
-      "validThrough": "2027-01-16T23:59:59+05:30",
-      "employmentType": "FULL_TIME",
-      "directApply": true,
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "RAILWAY Recruitment Board",
-        "sameAs": "https://indianrailways.gov.in"
-      },
-      "jobLocation": {
-        "@type": "Place",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "Bihar",
-          "addressRegion": "Bihar",
-          "addressCountry": "IN"
-        }
-      },
-      "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form"
-    },
-    {
-      "@context": "https://schema.org/",
-      "@type": "JobPosting",
-      "title": "Mazagon Dock Apprentice Online Form 2026 (200 Vacancy)",
-      "description": "<p>The Mazagon Dock Apprentice Recruitment 2026-27 notification announces 200 vacancies for Engineering Graduate, Engineering Diploma and General Stream Graduate Apprentices at Mazagon Dock Shipbuilders Limited (MDL). Eligible candidates with the prescribed Degree or Diploma qualification can apply online from 17 December 2026 to 06 January 2027 through the official website, mazagondock.in.</p>",
-      "identifier": {
-        "@type": "PropertyValue",
-        "name": "SARKARI NAUKAR BANEGA",
-        "value": "06b725b9d920"
-      },
-      "datePosted": "2026-12-17",
-      "validThrough": "2027-01-06T23:59:59+05:30",
-      "employmentType": "FULL_TIME",
-      "directApply": true,
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "Mazagon Dock Apprentice",
-        "sameAs": "https://mazagondock.in"
-      },
-      "jobLocation": {
-        "@type": "Place",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "All India / Central",
-          "addressRegion": "All India / Central",
-          "addressCountry": "IN"
-        }
-      },
-      "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form",
-      "totalJobOpenings": 200
-    },
-    {
-      "@context": "https://schema.org/",
-      "@type": "JobPosting",
-      "title": "Inside Kenya's Police Recruitment: Allegations of Bribery and Unfairness",
-      "description": "<p>Official notification for Inside Kenya's Police Recruitment: Allegations of Bribery and Unfairness. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.</p>",
-      "identifier": {
-        "@type": "PropertyValue",
-        "name": "SARKARI NAUKAR BANEGA",
-        "value": "4685576a3bd9"
-      },
-      "datePosted": "2026-12-16",
-      "validThrough": "2027-01-16T23:59:59+05:30",
-      "employmentType": "FULL_TIME",
-      "directApply": true,
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "Inside Recruitment Board",
-        "sameAs": "https://licindia.in"
-      },
-      "jobLocation": {
-        "@type": "Place",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "All India / Central",
-          "addressRegion": "All India / Central",
-          "addressCountry": "IN"
-        }
-      },
-      "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form"
-    },
-    {
-      "@context": "https://schema.org/",
-      "@type": "JobPosting",
-      "title": "GOVERNMENT OF INDIA, MINISTRY OF RAILWAYS, RAILWAY RECRUITMENT BOARD",
-      "description": "<p>Official notification for GOVERNMENT OF INDIA, MINISTRY OF RAILWAYS, RAILWAY RECRUITMENT BOARD. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.</p>",
-      "identifier": {
-        "@type": "PropertyValue",
-        "name": "SARKARI NAUKAR BANEGA",
-        "value": "24af80dd81ea"
-      },
-      "datePosted": "2026-12-16",
-      "validThrough": "2027-01-16T23:59:59+05:30",
-      "employmentType": "FULL_TIME",
-      "directApply": true,
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "GOVERNMENT Recruitment Board",
-        "sameAs": "https://indianrailways.gov.in"
       },
       "jobLocation": {
         "@type": "Place",
