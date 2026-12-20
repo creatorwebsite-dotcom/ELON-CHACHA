@@ -1,18 +1,18 @@
 {
   "portal_brand": "SARKARI NAUKAR BANEGA",
-  "updated_at": "20 Dec 2026, 06:03:25 AM IST",
-  "last_2hr_sync_ist": "20 Dec 2026, 06:03:25 AM IST",
-  "last_2hr_sync_iso": "2026-12-20T06:03:11+05:30",
+  "updated_at": "20 Dec 2026, 01:18:45 PM IST",
+  "last_2hr_sync_ist": "20 Dec 2026, 01:18:45 PM IST",
+  "last_2hr_sync_iso": "2026-12-20T13:18:22+05:30",
   "window_days": 15,
-  "pruned_posts_last_run": 109,
-  "unseen_auto_published_count": 977,
+  "pruned_posts_last_run": 87,
+  "unseen_auto_published_count": 919,
   "category_counts": {
-    "latest_jobs": 217,
-    "results": 222,
-    "admit_cards": 246,
-    "answer_keys": 138,
+    "latest_jobs": 207,
+    "results": 202,
+    "admit_cards": 233,
+    "answer_keys": 126,
     "syllabus": 97,
-    "admissions": 57
+    "admissions": 54
   },
   "trending_top_6": [
     {
@@ -22,6 +22,15 @@
       "url": "https://ojas.gujarat.gov.in/ojas1/AdvtDetailFiles/GPRB_202627_1.pdf",
       "details": "GPRB Quick Summary 2026 · 13,152 Posts COMPANY NAME Gujarat Police Recruitment Board POST NAME Police Constable, Motor Transport Supervisor and More QUALIFICATION Any Bachelors Degree, 12TH VACANCY 13,152 Posts LAST DATE 16-12-2026",
       "rushScore": 147,
+      "active": true
+    },
+    {
+      "id": "94ff4a08695e",
+      "title": "RRB Group D New Vacancy 2026-27 (OUT): 35,600 Posts Approved, Check Post-Wise Vacancy Details Here",
+      "sub": "Latest Jobs",
+      "url": "https://indianrailways.gov.in",
+      "details": "Official notification for RRB Group D New Vacancy 2026-27 (OUT): 35,600 Posts Approved, Check Post-Wise Vacancy Details Here. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.",
+      "rushScore": 125,
       "active": true
     },
     {
@@ -57,15 +66,6 @@
       "sub": "Result",
       "url": "https://rrb.indianrailways.gov.in/-/image/1797429230758CBAT_result_CEN.pdf/examsDocuments",
       "details": "The Railway Recruitment Boards (RRBs) have released the RRB ALP Final Result 2026 on 16 December 2026 for the recruitment of 10,970 Assistant Loco Pilot (ALP) vacancies under CEN 01/2025. Candidates who appeared for the Computer Based Aptitude Test (CBAT) conducted on 30 October and 12 November 2026 can check their results through the respective official RRB websites.",
-      "rushScore": 125,
-      "active": true
-    },
-    {
-      "id": "09acfc1f1729",
-      "title": "2 DAYS LEFT Gujarat Police 13,152 Various Posts Online Form 2026",
-      "sub": "Today Last Date",
-      "url": "https://ojas.gujarat.gov.in/ojas1/AdvtDetailFiles/GPRB_202627_1.pdf",
-      "details": "GPRB Quick Summary 2026 · 13,152 Posts COMPANY NAME Gujarat Police Recruitment Board POST NAME Police Constable, Motor Transport Supervisor and More QUALIFICATION Any Bachelors Degree, 12TH VACANCY 13,152 Posts LAST DATE 16-12-2026",
       "rushScore": 125,
       "active": true
     }
