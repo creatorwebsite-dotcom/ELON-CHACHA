@@ -62,6 +62,37 @@
     {
       "@context": "https://schema.org/",
       "@type": "JobPosting",
+      "title": "NABARD 158 Grade A Online Form 2026",
+      "description": "<p>National Bank for Agriculture and Rural Development (NABARD) has announced recruitment for 158 Assistant Manager Grade A posts . Online registration is scheduled from 23 December 2026 to 11 January 2027. The vacancies include 150 posts in Rural Development Banking Service (RDBS), 4 in Rajbhasha Service and 4 in Protocol &amp; Security Service.</p>",
+      "identifier": {
+        "@type": "PropertyValue",
+        "name": "SARKARI NAUKAR BANEGA",
+        "value": "14b6a7c10c4d"
+      },
+      "datePosted": "2026-12-23",
+      "validThrough": "2027-01-11T23:59:59+05:30",
+      "employmentType": "FULL_TIME",
+      "directApply": true,
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "NABARD 158 Grade A",
+        "sameAs": "https://www.nabard.org/"
+      },
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "All India / Central",
+          "addressRegion": "All India / Central",
+          "addressCountry": "IN"
+        }
+      },
+      "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form",
+      "totalJobOpenings": 158
+    },
+    {
+      "@context": "https://schema.org/",
+      "@type": "JobPosting",
       "title": "Sub-Divisional Magistrate Office, Erandol Police Patil Online Form 2026 (41 Vacancy)",
       "description": "<p>Office of the Sub-Divisional Magistrate, Erandol Division, Erandol, Dist. Jalgaon (Sub-Divisional Magistrate Office, Erandol), Maharashtra, has invited applications for 41 posts of Police Patil under Advt No. 01/2026. The online application is open from 21 December 2026 to 4 January 2027.</p>",
       "identifier": {
@@ -151,6 +182,36 @@
       },
       "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form",
       "totalJobOpenings": 35
+    },
+    {
+      "@context": "https://schema.org/",
+      "@type": "JobPosting",
+      "title": "AIIMS R.P. Centre Project Research Scientist-III (Medical) Recruitment 2026",
+      "description": "<p>Official notification for AIIMS R.P. Centre Project Research Scientist-III (Medical) Recruitment 2026. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.</p>",
+      "identifier": {
+        "@type": "PropertyValue",
+        "name": "SARKARI NAUKAR BANEGA",
+        "value": "32115070de9b"
+      },
+      "datePosted": "2026-12-20",
+      "validThrough": "2027-01-20T23:59:59+05:30",
+      "employmentType": "FULL_TIME",
+      "directApply": true,
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "AIIMS Recruitment Board",
+        "sameAs": "https://aiimsexams.ac.in"
+      },
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "All India / Central",
+          "addressRegion": "All India / Central",
+          "addressCountry": "IN"
+        }
+      },
+      "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form"
     },
     {
       "@context": "https://schema.org/",
@@ -2256,66 +2317,6 @@
       "hiringOrganization": {
         "@type": "Organization",
         "name": "IDFC Recruitment Board",
-        "sameAs": "https://licindia.in"
-      },
-      "jobLocation": {
-        "@type": "Place",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "All India / Central",
-          "addressRegion": "All India / Central",
-          "addressCountry": "IN"
-        }
-      },
-      "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form"
-    },
-    {
-      "@context": "https://schema.org/",
-      "@type": "JobPosting",
-      "title": "AP Police SI, constable recruitment deadline extended to Dec 26",
-      "description": "<p>Official notification for AP Police SI, constable recruitment deadline extended to Dec 26. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.</p>",
-      "identifier": {
-        "@type": "PropertyValue",
-        "name": "SARKARI NAUKAR BANEGA",
-        "value": "eb454b03b013"
-      },
-      "datePosted": "2026-12-17",
-      "validThrough": "2027-01-16T23:59:59+05:30",
-      "employmentType": "FULL_TIME",
-      "directApply": true,
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "AP Recruitment Board",
-        "sameAs": "https://licindia.in"
-      },
-      "jobLocation": {
-        "@type": "Place",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "All India / Central",
-          "addressRegion": "All India / Central",
-          "addressCountry": "IN"
-        }
-      },
-      "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form"
-    },
-    {
-      "@context": "https://schema.org/",
-      "@type": "JobPosting",
-      "title": "Govt raises police recruitment upper age limit by two years",
-      "description": "<p>Official notification for Govt raises police recruitment upper age limit by two years. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.</p>",
-      "identifier": {
-        "@type": "PropertyValue",
-        "name": "SARKARI NAUKAR BANEGA",
-        "value": "abb06974a58a"
-      },
-      "datePosted": "2026-12-17",
-      "validThrough": "2027-01-16T23:59:59+05:30",
-      "employmentType": "FULL_TIME",
-      "directApply": true,
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "Govt Recruitment Board",
         "sameAs": "https://licindia.in"
       },
       "jobLocation": {
