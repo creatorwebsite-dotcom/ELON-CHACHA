@@ -1,18 +1,18 @@
 {
   "portal_brand": "SARKARI NAUKAR BANEGA",
-  "updated_at": "21 Dec 2026, 09:49:47 AM IST",
-  "last_2hr_sync_ist": "21 Dec 2026, 09:49:47 AM IST",
-  "last_2hr_sync_iso": "2026-12-21T09:49:31+05:30",
+  "updated_at": "21 Dec 2026, 08:00:23 PM IST",
+  "last_2hr_sync_ist": "21 Dec 2026, 08:00:23 PM IST",
+  "last_2hr_sync_iso": "2026-12-21T20:00:07+05:30",
   "window_days": 15,
-  "pruned_posts_last_run": 9,
-  "unseen_auto_published_count": 973,
+  "pruned_posts_last_run": 85,
+  "unseen_auto_published_count": 946,
   "category_counts": {
-    "latest_jobs": 226,
-    "results": 207,
-    "admit_cards": 245,
-    "answer_keys": 135,
-    "syllabus": 104,
-    "admissions": 56
+    "latest_jobs": 207,
+    "results": 215,
+    "admit_cards": 238,
+    "answer_keys": 130,
+    "syllabus": 99,
+    "admissions": 57
   },
   "trending_top_6": [
     {
@@ -22,6 +22,15 @@
       "url": "https://ojas.gujarat.gov.in/ojas1/AdvtDetailFiles/GPRB_202627_1.pdf",
       "details": "GPRB Quick Summary 2026 · 13,152 Posts COMPANY NAME Gujarat Police Recruitment Board POST NAME Police Constable, Motor Transport Supervisor and More QUALIFICATION Any Bachelors Degree, 12TH VACANCY 13,152 Posts LAST DATE 16-12-2026",
       "rushScore": 147,
+      "active": true
+    },
+    {
+      "id": "d05bdd459c90",
+      "title": "RRB JE Result 04/2026 Out",
+      "sub": "Last Date Extended",
+      "url": "https://rrb.indianrailways.gov.in/-/image/1797853203671CBT_1_publishing.pdf/examsDocuments",
+      "details": "The RRB JE CBT 1 Result 2026 is being published in zone-wise PDF format along with post-wise and category-wise cut-off marks. The recruitment covers 4,487 revised vacancies under CEN No. 04/2026. Candidates can access their individual scorecards from 21 December 2026 at 5:00 PM to 5 January 2027 at 11:55 PM. The second-stage CBT is tentatively scheduled for 19 January 2027 .",
+      "rushScore": 133,
       "active": true
     },
     {
@@ -57,15 +66,6 @@
       "sub": "Latest Jobs",
       "url": "https://indianrailways.gov.in",
       "details": "Official notification for RRB Group D Vacancy 2026 🔥 Railway Group D 35,600 Posts! बड़ी खुशखबरी | Gagan Pratap Sir. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.",
-      "rushScore": 125,
-      "active": true
-    },
-    {
-      "id": "f7302489a0cd",
-      "title": "RRB ALP Final Result 2026",
-      "sub": "Result",
-      "url": "https://rrb.indianrailways.gov.in/-/image/1797429230758CBAT_result_CEN.pdf/examsDocuments",
-      "details": "The Railway Recruitment Boards (RRBs) have released the RRB ALP Final Result 2026 on 16 December 2026 for the recruitment of 10,970 Assistant Loco Pilot (ALP) vacancies under CEN 01/2025. Candidates who appeared for the Computer Based Aptitude Test (CBAT) conducted on 30 October and 12 November 2026 can check their results through the respective official RRB websites.",
       "rushScore": 125,
       "active": true
     }
