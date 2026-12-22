@@ -1,18 +1,18 @@
 {
   "portal_brand": "SARKARI NAUKAR BANEGA",
-  "updated_at": "22 Dec 2026, 11:20:06 AM IST",
-  "last_2hr_sync_ist": "22 Dec 2026, 11:20:06 AM IST",
-  "last_2hr_sync_iso": "2026-12-22T11:19:56+05:30",
+  "updated_at": "22 Dec 2026, 07:09:43 PM IST",
+  "last_2hr_sync_ist": "22 Dec 2026, 07:09:43 PM IST",
+  "last_2hr_sync_iso": "2026-12-22T19:09:26+05:30",
   "window_days": 15,
   "pruned_posts_last_run": 3,
-  "unseen_auto_published_count": 1000,
+  "unseen_auto_published_count": 1061,
   "category_counts": {
-    "latest_jobs": 223,
-    "results": 224,
-    "admit_cards": 246,
-    "answer_keys": 136,
-    "syllabus": 108,
-    "admissions": 63
+    "latest_jobs": 235,
+    "results": 240,
+    "admit_cards": 261,
+    "answer_keys": 145,
+    "syllabus": 109,
+    "admissions": 71
   },
   "trending_top_6": [
     {
@@ -31,6 +31,15 @@
       "url": "https://rrb.indianrailways.gov.in/-/image/1797853203671CBT_1_publishing.pdf/examsDocuments",
       "details": "The RRB JE CBT 1 Result 2026 is being published in zone-wise PDF format along with post-wise and category-wise cut-off marks. The recruitment covers 4,487 revised vacancies under CEN No. 04/2026. Candidates can access their individual scorecards from 21 December 2026 at 5:00 PM to 5 January 2027 at 11:55 PM. The second-stage CBT is tentatively scheduled for 19 January 2027 .",
       "rushScore": 133,
+      "active": true
+    },
+    {
+      "id": "321d4b31a675",
+      "title": "SSC GD New Vacancy 2026-27 | 93,139 Posts? | SSC GD Notification 2027 |SSC GD Exam Date & Form Date?",
+      "sub": "Latest Jobs",
+      "url": "https://ssc.gov.in",
+      "details": "Official notification for SSC GD New Vacancy 2026-27 | 93,139 Posts? | SSC GD Notification 2027 |SSC GD Exam Date & Form Date?. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.",
+      "rushScore": 125,
       "active": true
     },
     {
@@ -57,15 +66,6 @@
       "sub": "Latest Jobs",
       "url": "https://indianrailways.gov.in",
       "details": "Official notification for RRB Group D New Vacancy 2026-27 (OUT): 35,600 Posts Approved, Check Post-Wise Vacancy Details Here. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.",
-      "rushScore": 125,
-      "active": true
-    },
-    {
-      "id": "c533ba3dbbd0",
-      "title": "RRB Group D Vacancy 2026-27 (OUT): 35,600 Posts Approved, Check Post-Wise Vacancy Details Here",
-      "sub": "Latest Jobs",
-      "url": "https://indianrailways.gov.in",
-      "details": "Official notification for RRB Group D Vacancy 2026-27 (OUT): 35,600 Posts Approved, Check Post-Wise Vacancy Details Here. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.",
       "rushScore": 125,
       "active": true
     }
