@@ -62,6 +62,67 @@
     {
       "@context": "https://schema.org/",
       "@type": "JobPosting",
+      "title": "UIIC 400 Assistant Online Form 2026",
+      "description": "<p>The United India Insurance Company Limited (UIIC) has released the UIIC Assistant Recruitment 2026 notification for 400 Assistant vacancies across various States and Union Territories in India. The online application process will start on 26 December 2026 and continue until 14 January 2027 . Interested and eligible candidates can apply online through the official website, uiic.co.in.</p>",
+      "identifier": {
+        "@type": "PropertyValue",
+        "name": "SARKARI NAUKAR BANEGA",
+        "value": "2c79b65ef14a"
+      },
+      "datePosted": "2026-12-26",
+      "validThrough": "2027-01-14T23:59:59+05:30",
+      "employmentType": "FULL_TIME",
+      "directApply": true,
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "UIIC 400 Assistant",
+        "sameAs": "https://uiic.co.in/"
+      },
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "All India / Central",
+          "addressRegion": "All India / Central",
+          "addressCountry": "IN"
+        }
+      },
+      "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form",
+      "totalJobOpenings": 400
+    },
+    {
+      "@context": "https://schema.org/",
+      "@type": "JobPosting",
+      "title": "Lucknow टूटा! 10,000 बांटने चली सरकार 60,000 नौकरी क्यों नहीं दे रही? Shikshak Bharti | UP Bulletin",
+      "description": "<p>Official notification for Lucknow टूटा! 10,000 बांटने चली सरकार 60,000 नौकरी क्यों नहीं दे रही? Shikshak Bharti | UP Bulletin. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.</p>",
+      "identifier": {
+        "@type": "PropertyValue",
+        "name": "SARKARI NAUKAR BANEGA",
+        "value": "0f6bfb0abada"
+      },
+      "datePosted": "2026-12-24",
+      "validThrough": "2027-01-23T23:59:59+05:30",
+      "employmentType": "FULL_TIME",
+      "directApply": true,
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "Lucknow Recruitment Board",
+        "sameAs": "https://ssc.gov.in"
+      },
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Uttar Pradesh",
+          "addressRegion": "Uttar Pradesh",
+          "addressCountry": "IN"
+        }
+      },
+      "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form"
+    },
+    {
+      "@context": "https://schema.org/",
+      "@type": "JobPosting",
       "title": "IBPS Clerk 2026 Vacancy Increased 🔥 | 14,353 Total Vacancies | State-Wise & Bank-Wise Details",
       "description": "<p>Official notification for IBPS Clerk 2026 Vacancy Increased 🔥 | 14,353 Total Vacancies | State-Wise &amp; Bank-Wise Details. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.</p>",
       "identifier": {
@@ -480,6 +541,37 @@
       },
       "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form",
       "totalJobOpenings": 2954
+    },
+    {
+      "@context": "https://schema.org/",
+      "@type": "JobPosting",
+      "title": "RRC Western Railway Apprentice Online Form 2026 (6473 Vacancy)",
+      "description": "<p>The Railway Recruitment Cell (RRC), Western Railway has announced the RRC Western Railway Apprentice Recruitment 2026 for 6,473 Act Apprentice training slots across various railway divisions and workshops for the year 2026-27. The online application window opens on 24 December 2026 at 11:00 AM and closes on 23 January 2027 at 5:00 PM . Interested candidates can submit their applications through the official website, rrc-wr.com.</p>",
+      "identifier": {
+        "@type": "PropertyValue",
+        "name": "SARKARI NAUKAR BANEGA",
+        "value": "38a4f21ae0e4"
+      },
+      "datePosted": "2026-12-23",
+      "validThrough": "2027-01-23T23:59:59+05:30",
+      "employmentType": "FULL_TIME",
+      "directApply": true,
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "RRC Western Railway Apprentice",
+        "sameAs": "https://www.rrc-wr.com/"
+      },
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "All India / Central",
+          "addressRegion": "All India / Central",
+          "addressCountry": "IN"
+        }
+      },
+      "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form",
+      "totalJobOpenings": 6473
     },
     {
       "@context": "https://schema.org/",
@@ -1059,6 +1151,36 @@
       },
       "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form",
       "totalJobOpenings": 285
+    },
+    {
+      "@context": "https://schema.org/",
+      "@type": "JobPosting",
+      "title": "Bandhan Bank Recruitment 2027 | Freshers Job | Private Bank Job Vacancy 2027 | Latest Bank Jobs 2027",
+      "description": "<p>Official notification for Bandhan Bank Recruitment 2027 | Freshers Job | Private Bank Job Vacancy 2027 | Latest Bank Jobs 2027. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.</p>",
+      "identifier": {
+        "@type": "PropertyValue",
+        "name": "SARKARI NAUKAR BANEGA",
+        "value": "c66a47231753"
+      },
+      "datePosted": "2026-12-22",
+      "validThrough": "2027-01-23T23:59:59+05:30",
+      "employmentType": "FULL_TIME",
+      "directApply": true,
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "Bandhan Recruitment Board",
+        "sameAs": "https://ssc.gov.in"
+      },
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "All India / Central",
+          "addressRegion": "All India / Central",
+          "addressCountry": "IN"
+        }
+      },
+      "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form"
     },
     {
       "@context": "https://schema.org/",
@@ -2208,129 +2330,6 @@
       },
       "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form",
       "totalJobOpenings": 47
-    },
-    {
-      "@context": "https://schema.org/",
-      "@type": "JobPosting",
-      "title": "Sub-Divisional Magistrate Office, Pachora Police Patil Online Form 2026 (35 Vacancy)",
-      "description": "<p>Office of the Sub-Divisional Magistrate, Pachora Division, Pachora, District Jalgaon (Sub-Divisional Magistrate Office, Pachora), Maharashtra, has invited applications for 35 posts of Police Patil under Advt No. 02/2026. The online application is open from 21 December 2026 to 4 January 2027.</p>",
-      "identifier": {
-        "@type": "PropertyValue",
-        "name": "SARKARI NAUKAR BANEGA",
-        "value": "d00896daeba5"
-      },
-      "datePosted": "2026-12-21",
-      "validThrough": "2027-01-04T23:59:59+05:30",
-      "employmentType": "FULL_TIME",
-      "directApply": true,
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "Sub-Divisional Magistrate Office, Pachora Police Patil",
-        "sameAs": "https://jalgaonpp.recruitonline.in"
-      },
-      "jobLocation": {
-        "@type": "Place",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "All India / Central",
-          "addressRegion": "All India / Central",
-          "addressCountry": "IN"
-        }
-      },
-      "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form",
-      "totalJobOpenings": 35
-    },
-    {
-      "@context": "https://schema.org/",
-      "@type": "JobPosting",
-      "title": "Directorate of Enforcement Legal Consultant Recruitment 2026 (124 Vacancy)",
-      "description": "<p>The official notification does not mention an application fee.</p>",
-      "identifier": {
-        "@type": "PropertyValue",
-        "name": "SARKARI NAUKAR BANEGA",
-        "value": "1e74a6155c4c"
-      },
-      "datePosted": "2026-12-21",
-      "validThrough": "2027-01-20T23:59:59+05:30",
-      "employmentType": "FULL_TIME",
-      "directApply": true,
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "Directorate of Enforcement Legal Consultant",
-        "sameAs": "http://enforcementdirectorate.gov.in"
-      },
-      "jobLocation": {
-        "@type": "Place",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "All India / Central",
-          "addressRegion": "All India / Central",
-          "addressCountry": "IN"
-        }
-      },
-      "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form",
-      "totalJobOpenings": 124
-    },
-    {
-      "@context": "https://schema.org/",
-      "@type": "JobPosting",
-      "title": "GGU Bilaspur Guest Faculty Recruitment 2026",
-      "description": "<p>The university has listed 84 tentative Temporary Faculty vacancies across the following departments.</p>",
-      "identifier": {
-        "@type": "PropertyValue",
-        "name": "SARKARI NAUKAR BANEGA",
-        "value": "883b98ab49db"
-      },
-      "datePosted": "2026-12-21",
-      "validThrough": "2027-01-22T23:59:59+05:30",
-      "employmentType": "FULL_TIME",
-      "directApply": true,
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "GGU Bilaspur Guest Faculty",
-        "sameAs": "https://www.ggu.ac.in/"
-      },
-      "jobLocation": {
-        "@type": "Place",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "All India / Central",
-          "addressRegion": "All India / Central",
-          "addressCountry": "IN"
-        }
-      },
-      "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form",
-      "totalJobOpenings": 84
-    },
-    {
-      "@context": "https://schema.org/",
-      "@type": "JobPosting",
-      "title": "AIIMS R.P. Centre Project Research Scientist-III (Medical) Recruitment 2026",
-      "description": "<p>Official notification for AIIMS R.P. Centre Project Research Scientist-III (Medical) Recruitment 2026. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.</p>",
-      "identifier": {
-        "@type": "PropertyValue",
-        "name": "SARKARI NAUKAR BANEGA",
-        "value": "32115070de9b"
-      },
-      "datePosted": "2026-12-20",
-      "validThrough": "2027-01-20T23:59:59+05:30",
-      "employmentType": "FULL_TIME",
-      "directApply": true,
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "AIIMS Recruitment Board",
-        "sameAs": "https://aiimsexams.ac.in"
-      },
-      "jobLocation": {
-        "@type": "Place",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "All India / Central",
-          "addressRegion": "All India / Central",
-          "addressCountry": "IN"
-        }
-      },
-      "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form"
     }
   ]
 }
