@@ -1,18 +1,18 @@
 {
   "portal_brand": "SARKARI NAUKAR BANEGA",
-  "updated_at": "24 Dec 2026, 10:40:34 AM IST",
-  "last_2hr_sync_ist": "24 Dec 2026, 10:40:34 AM IST",
-  "last_2hr_sync_iso": "2026-12-24T10:40:21+05:30",
+  "updated_at": "24 Dec 2026, 07:00:43 PM IST",
+  "last_2hr_sync_ist": "24 Dec 2026, 07:00:43 PM IST",
+  "last_2hr_sync_iso": "2026-12-24T19:00:31+05:30",
   "window_days": 15,
-  "pruned_posts_last_run": 2,
-  "unseen_auto_published_count": 1138,
+  "pruned_posts_last_run": 162,
+  "unseen_auto_published_count": 1035,
   "category_counts": {
-    "latest_jobs": 266,
-    "results": 247,
-    "admit_cards": 262,
-    "answer_keys": 159,
-    "syllabus": 120,
-    "admissions": 84
+    "latest_jobs": 253,
+    "results": 250,
+    "admit_cards": 246,
+    "answer_keys": 110,
+    "syllabus": 99,
+    "admissions": 77
   },
   "trending_top_6": [
     {
@@ -34,6 +34,24 @@
       "active": true
     },
     {
+      "id": "445a0c20ebfd",
+      "title": "RRB Group D Recruitment 2026: Big Change In Railway Recruitment Rules, 35,600 Vacancies Approved",
+      "sub": "Latest Jobs",
+      "url": "https://indianrailways.gov.in",
+      "details": "Official notification for RRB Group D Recruitment 2026: Big Change In Railway Recruitment Rules, 35,600 Vacancies Approved. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.",
+      "rushScore": 125,
+      "active": true
+    },
+    {
+      "id": "0961f50802c7",
+      "title": "SSC GD 2027 Notification 🔥 93,139 Vacancies? कब आएगा फॉर्म | Gagan Pratap Sir",
+      "sub": "Syllabus",
+      "url": "https://ssc.gov.in",
+      "details": "Official notification for SSC GD 2027 Notification 🔥 93,139 Vacancies? कब आएगा फॉर्म | Gagan Pratap Sir. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.",
+      "rushScore": 125,
+      "active": true
+    },
+    {
       "id": "0c947545eac2",
       "title": "IBPS Clerk 16th Prelims Result / Score Card 2026",
       "sub": "Result",
@@ -48,24 +66,6 @@
       "sub": "Latest Jobs",
       "url": "https://ssc.gov.in",
       "details": "Official notification for SSC GD New Vacancy 2026-27 | 93,139 Posts? | SSC GD Notification 2027 |SSC GD Exam Date & Form Date?. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.",
-      "rushScore": 125,
-      "active": true
-    },
-    {
-      "id": "bcd9b1571bca",
-      "title": "RRB Group D Vacancy 2026 | 35,600 Posts, Form & Exam Date | Pointsman & Track Maintainer",
-      "sub": "Latest Jobs",
-      "url": "https://indianrailways.gov.in",
-      "details": "Official notification for RRB Group D Vacancy 2026 | 35,600 Posts, Form & Exam Date | Pointsman & Track Maintainer. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.",
-      "rushScore": 125,
-      "active": true
-    },
-    {
-      "id": "8fad63b696d4",
-      "title": "RRB Group D New Vacancy 2026, 35,600 Posts Approved",
-      "sub": "Latest Jobs",
-      "url": "https://indianrailways.gov.in",
-      "details": "Official notification for RRB Group D New Vacancy 2026, 35,600 Posts Approved. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.",
       "rushScore": 125,
       "active": true
     }
