@@ -93,6 +93,67 @@
     {
       "@context": "https://schema.org/",
       "@type": "JobPosting",
+      "title": "RRB JE Civil Provisional Selection List 2026",
+      "description": "<p>Particulars Details Organisation Railway Recruitment Board (RRB) RRB Page RRB Muzaffarpur CEN Number 05/2025 Post Name JE/Civil (Design, Drawing and Estimation) Update Provisional Selection List - Part Panel II Status Released Format PDF Official Website rrb.indianrailways.gov.in</p>",
+      "identifier": {
+        "@type": "PropertyValue",
+        "name": "SARKARI NAUKAR BANEGA",
+        "value": "eb52262903ac"
+      },
+      "datePosted": "2026-12-26",
+      "validThrough": "2027-01-25T23:59:59+05:30",
+      "employmentType": "FULL_TIME",
+      "directApply": true,
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "RRB JE Civil Provisional Selection List",
+        "sameAs": "https://rrb.indianrailways.gov.in/"
+      },
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "All India / Central",
+          "addressRegion": "All India / Central",
+          "addressCountry": "IN"
+        }
+      },
+      "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form"
+    },
+    {
+      "@context": "https://schema.org/",
+      "@type": "JobPosting",
+      "title": "JK Bank Apprentice Recruitment 2026: Last Date to Apply Online for 614 Vacancies, Check Eligibility & Direct Link Here",
+      "description": "<p>Official notification for JK Bank Apprentice Recruitment 2026: Last Date to Apply Online for 614 Vacancies, Check Eligibility &amp; Direct Link Here. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.</p>",
+      "identifier": {
+        "@type": "PropertyValue",
+        "name": "SARKARI NAUKAR BANEGA",
+        "value": "5bffd7322bd1"
+      },
+      "datePosted": "2026-12-26",
+      "validThrough": "2027-01-25T23:59:59+05:30",
+      "employmentType": "FULL_TIME",
+      "directApply": true,
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "JK Recruitment Board",
+        "sameAs": "https://ssc.gov.in"
+      },
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "All India / Central",
+          "addressRegion": "All India / Central",
+          "addressCountry": "IN"
+        }
+      },
+      "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form",
+      "totalJobOpenings": 614
+    },
+    {
+      "@context": "https://schema.org/",
+      "@type": "JobPosting",
       "title": "UIIC 400 Assistant Online Form 2026",
       "description": "<p>The United India Insurance Company Limited (UIIC) has released the UIIC Assistant Recruitment 2026 notification for 400 Assistant vacancies across various States and Union Territories in India. The online application process will start on 26 December 2026 and continue until 14 January 2027 . Interested and eligible candidates can apply online through the official website, uiic.co.in.</p>",
       "identifier": {
@@ -2261,68 +2322,6 @@
       "hiringOrganization": {
         "@type": "Organization",
         "name": "NABARD 158 Grade A",
-        "sameAs": "https://www.nabard.org/"
-      },
-      "jobLocation": {
-        "@type": "Place",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "All India / Central",
-          "addressRegion": "All India / Central",
-          "addressCountry": "IN"
-        }
-      },
-      "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form",
-      "totalJobOpenings": 158
-    },
-    {
-      "@context": "https://schema.org/",
-      "@type": "JobPosting",
-      "title": "NABARD 158 Grade A Notification 2026-27",
-      "description": "<p>The National Bank for Agriculture and Rural Development (NABARD) has released the NABARD Grade A Recruitment 2026 short notification for 158 Assistant Manager vacancies in Rural Development Banking Service (RDBS), Rajbhasha Service and Protocol &amp; Security Service. Eligible candidates can apply online at nabard.org from 23 December 2026 to 11 January 2027 .</p>",
-      "identifier": {
-        "@type": "PropertyValue",
-        "name": "SARKARI NAUKAR BANEGA",
-        "value": "e49bb932e91b"
-      },
-      "datePosted": "2026-12-23",
-      "validThrough": "2027-01-11T23:59:59+05:30",
-      "employmentType": "FULL_TIME",
-      "directApply": true,
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "NABARD 158 Grade A Notification",
-        "sameAs": "https://www.nabard.org/"
-      },
-      "jobLocation": {
-        "@type": "Place",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "All India / Central",
-          "addressRegion": "All India / Central",
-          "addressCountry": "IN"
-        }
-      },
-      "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form",
-      "totalJobOpenings": 158
-    },
-    {
-      "@context": "https://schema.org/",
-      "@type": "JobPosting",
-      "title": "NABARD Grade A Assistant Manager Notification OUT 2026-27",
-      "description": "<p>NABARD is conducting Grade A Officer Recruitment 2026 for 158 Assistant Manager vacancies under Advertisement No. 06/Grade A/2026-27. Check the key recruitment details below.</p>",
-      "identifier": {
-        "@type": "PropertyValue",
-        "name": "SARKARI NAUKAR BANEGA",
-        "value": "83dd39177387"
-      },
-      "datePosted": "2026-12-23",
-      "validThrough": "2027-01-11T23:59:59+05:30",
-      "employmentType": "FULL_TIME",
-      "directApply": true,
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "NABARD Grade A Assistant Manager Notification OUT",
         "sameAs": "https://www.nabard.org/"
       },
       "jobLocation": {
