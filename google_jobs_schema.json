@@ -93,6 +93,37 @@
     {
       "@context": "https://schema.org/",
       "@type": "JobPosting",
+      "title": "Punjab and Haryana High Court Additional District & Sessions Judge Online Form 2026 (32 Vacancy)",
+      "description": "<p>The High Court of Punjab &amp; Haryana, Chandigarh issues this notification by order of the Hon'ble Acting Chief Justice and Judges, signed by the Registrar (Recruitment) for the Registrar General. The vacancies are in the cadre of Haryana Superior Judicial Service and are filled from eligible Advocates or persons in the Subordinate Judicial Service through a competitive examination.</p>",
+      "identifier": {
+        "@type": "PropertyValue",
+        "name": "SARKARI NAUKAR BANEGA",
+        "value": "89e38af9c7b0"
+      },
+      "datePosted": "2026-12-28",
+      "validThrough": "2027-01-31T23:59:59+05:30",
+      "employmentType": "FULL_TIME",
+      "directApply": true,
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "Punjab and Haryana High Court Additional District & Sessions Judge",
+        "sameAs": "https://www.highcourtchd.gov.in"
+      },
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Haryana",
+          "addressRegion": "Haryana",
+          "addressCountry": "IN"
+        }
+      },
+      "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form",
+      "totalJobOpenings": 32
+    },
+    {
+      "@context": "https://schema.org/",
+      "@type": "JobPosting",
       "title": "Karnataka police transfers: Alok Kumar is new DGP, Recruitment; Soumendu Mukherjee gets Prisons",
       "description": "<p>Official notification for Karnataka police transfers: Alok Kumar is new DGP, Recruitment; Soumendu Mukherjee gets Prisons. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.</p>",
       "identifier": {
@@ -2293,36 +2324,6 @@
       "hiringOrganization": {
         "@type": "Organization",
         "name": "కానిస్టేబుల్ Recruitment Board",
-        "sameAs": "https://licindia.in"
-      },
-      "jobLocation": {
-        "@type": "Place",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "All India / Central",
-          "addressRegion": "All India / Central",
-          "addressCountry": "IN"
-        }
-      },
-      "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form"
-    },
-    {
-      "@context": "https://schema.org/",
-      "@type": "JobPosting",
-      "title": "MIZORAM POLICE Recruitment of Constable, 2026 No.E/PHQ/Const(UB/AB)Recruit/2026/Vol-I/ Dated 23rd Dec. 2026",
-      "description": "<p>Official notification for MIZORAM POLICE Recruitment of Constable, 2026 No.E/PHQ/Const(UB/AB)Recruit/2026/Vol-I/ Dated 23rd Dec. 2026. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.</p>",
-      "identifier": {
-        "@type": "PropertyValue",
-        "name": "SARKARI NAUKAR BANEGA",
-        "value": "553236f12c73"
-      },
-      "datePosted": "2026-12-23",
-      "validThrough": "2026-12-23T23:59:59+05:30",
-      "employmentType": "FULL_TIME",
-      "directApply": true,
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "MIZORAM Recruitment Board",
         "sameAs": "https://licindia.in"
       },
       "jobLocation": {
