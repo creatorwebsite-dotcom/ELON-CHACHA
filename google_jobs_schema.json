@@ -183,6 +183,37 @@
     {
       "@context": "https://schema.org/",
       "@type": "JobPosting",
+      "title": "Ludhiana District Court Various Posts Offline Form 2026 (23 Vacancy)",
+      "description": "<p>Office of the District &amp; Sessions Judge, Ludhiana (Ludhiana District Court), Punjab, has invited applications for 23 posts in 2 roles under Advt No. 6249/G. The posts include Peon, Process Server. Applications are to be sent offline and must reach the organisation by 11 January 2027.</p>",
+      "identifier": {
+        "@type": "PropertyValue",
+        "name": "SARKARI NAUKAR BANEGA",
+        "value": "1d21be680587"
+      },
+      "datePosted": "2026-12-27",
+      "validThrough": "2027-01-11T23:59:59+05:30",
+      "employmentType": "FULL_TIME",
+      "directApply": true,
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "Ludhiana District Court Various Posts Offline Form",
+        "sameAs": "https://ludhiana.dcourts.gov.in/"
+      },
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "All India / Central",
+          "addressRegion": "All India / Central",
+          "addressCountry": "IN"
+        }
+      },
+      "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form",
+      "totalJobOpenings": 23
+    },
+    {
+      "@context": "https://schema.org/",
+      "@type": "JobPosting",
       "title": "JKSSB SI Recruitment 2026 Notification Out, 274 Vacancies, Apply Link @jkssb.nic.in",
       "description": "<p>Official notification for JKSSB SI Recruitment 2026 Notification Out, 274 Vacancies, Apply Link @jkssb.nic.in. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.</p>",
       "identifier": {
@@ -2218,6 +2249,36 @@
     {
       "@context": "https://schema.org/",
       "@type": "JobPosting",
+      "title": "Manipur Police Extends Last Date for Submission of Recruitment Application Forms Till December 31, 2026",
+      "description": "<p>Official notification for Manipur Police Extends Last Date for Submission of Recruitment Application Forms Till December 31, 2026. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.</p>",
+      "identifier": {
+        "@type": "PropertyValue",
+        "name": "SARKARI NAUKAR BANEGA",
+        "value": "cf28d97ac927"
+      },
+      "datePosted": "2026-12-23",
+      "validThrough": "2026-12-31T23:59:59+05:30",
+      "employmentType": "FULL_TIME",
+      "directApply": true,
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "Manipur Recruitment Board",
+        "sameAs": "https://licindia.in"
+      },
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "All India / Central",
+          "addressRegion": "All India / Central",
+          "addressCountry": "IN"
+        }
+      },
+      "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form"
+    },
+    {
+      "@context": "https://schema.org/",
+      "@type": "JobPosting",
       "title": "కానిస్టేబుల్ నియామక పరీక్షపై బీఆర్ఎస్ వాయిదా తీర్మానం తిరస్కరణ..! Police Recruitment Controversy",
       "description": "<p>Official notification for కానిస్టేబుల్ నియామక పరీక్షపై బీఆర్ఎస్ వాయిదా తీర్మానం తిరస్కరణ..! Police Recruitment Controversy. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.</p>",
       "identifier": {
@@ -2262,66 +2323,6 @@
       "hiringOrganization": {
         "@type": "Organization",
         "name": "MIZORAM Recruitment Board",
-        "sameAs": "https://licindia.in"
-      },
-      "jobLocation": {
-        "@type": "Place",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "All India / Central",
-          "addressRegion": "All India / Central",
-          "addressCountry": "IN"
-        }
-      },
-      "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form"
-    },
-    {
-      "@context": "https://schema.org/",
-      "@type": "JobPosting",
-      "title": "NTPC Assistant Officer Online Form 2026",
-      "description": "<p>National Thermal Power Corporation (NTPC), Across India, has invited applications for 20 posts of Assistant Officer (Corporate Communication) under Advt No. 20/26. The online application is open from 29 December 2026 to 12 January 2027.</p>",
-      "identifier": {
-        "@type": "PropertyValue",
-        "name": "SARKARI NAUKAR BANEGA",
-        "value": "b2c51c7029de"
-      },
-      "datePosted": "2026-12-23",
-      "validThrough": "2027-01-12T23:59:59+05:30",
-      "employmentType": "FULL_TIME",
-      "directApply": true,
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "NTPC Assistant Officer",
-        "sameAs": "https://ntpc.co.in/"
-      },
-      "jobLocation": {
-        "@type": "Place",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "All India / Central",
-          "addressRegion": "All India / Central",
-          "addressCountry": "IN"
-        }
-      },
-      "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form"
-    },
-    {
-      "@context": "https://schema.org/",
-      "@type": "JobPosting",
-      "title": "AP Police Exam Date 2026-27 Out @slprb.ap.gov.in, 1534 Constable, SI Vacancy, Revised Exam Scheduled",
-      "description": "<p>Official notification for AP Police Exam Date 2026-27 Out @slprb.ap.gov.in, 1534 Constable, SI Vacancy, Revised Exam Scheduled. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.</p>",
-      "identifier": {
-        "@type": "PropertyValue",
-        "name": "SARKARI NAUKAR BANEGA",
-        "value": "a313a19bd0c7"
-      },
-      "datePosted": "2026-12-23",
-      "validThrough": "2027-01-22T23:59:59+05:30",
-      "employmentType": "FULL_TIME",
-      "directApply": true,
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "AP Recruitment Board",
         "sameAs": "https://licindia.in"
       },
       "jobLocation": {
