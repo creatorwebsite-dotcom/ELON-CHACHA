@@ -1,18 +1,18 @@
 {
   "portal_brand": "SARKARI NAUKAR BANEGA",
-  "updated_at": "28 Dec 2026, 10:35:07 AM IST",
-  "last_2hr_sync_ist": "28 Dec 2026, 10:35:07 AM IST",
-  "last_2hr_sync_iso": "2026-12-28T10:34:51+05:30",
+  "updated_at": "28 Dec 2026, 09:17:57 PM IST",
+  "last_2hr_sync_ist": "28 Dec 2026, 09:17:57 PM IST",
+  "last_2hr_sync_iso": "2026-12-28T21:17:46+05:30",
   "window_days": 15,
-  "pruned_posts_last_run": 12,
-  "unseen_auto_published_count": 1104,
+  "pruned_posts_last_run": 9,
+  "unseen_auto_published_count": 1154,
   "category_counts": {
-    "latest_jobs": 298,
-    "results": 259,
-    "admit_cards": 253,
-    "answer_keys": 110,
-    "syllabus": 95,
-    "admissions": 89
+    "latest_jobs": 312,
+    "results": 273,
+    "admit_cards": 265,
+    "answer_keys": 113,
+    "syllabus": 98,
+    "admissions": 93
   },
   "trending_top_6": [
     {
@@ -34,38 +34,38 @@
       "active": true
     },
     {
-      "id": "445a0c20ebfd",
-      "title": "RRB Group D Recruitment 2026: Big Change In Railway Recruitment Rules, 35,600 Vacancies Approved",
+      "id": "ab20dfb2b5a0",
+      "title": "RRB Group D Result 2026 Out",
+      "sub": "Result",
+      "url": "https://rrbahmedabad.gov.in/wp-content/uploads/2026/07/L1-cen-082024-result.pdf",
+      "details": "Particulars Details Recruiting Body Railway Recruitment Board (RRB) Advertisement Number CEN 08/2024 Post Name Group D (Level 1 Posts) Total Vacancies 32,438 CBT Exam Dates 27 November 2025 to 10 February 2026 Candidates Appeared Approx. 1.08 crore Result Status Released Result Release Date 1st July 2026 Selection Stages CBT, PET, Document Verification, Medical Examination Official Website Respective RRB regional websites",
+      "rushScore": 125,
+      "active": true
+    },
+    {
+      "id": "6b3d8c5c8d61",
+      "title": "RRB Group D Short Notice 2026-27 Out: Apply Online for 35,600 Posts; Check Vacancy, Eligibility & More",
       "sub": "Latest Jobs",
       "url": "https://indianrailways.gov.in",
-      "details": "Official notification for RRB Group D Recruitment 2026: Big Change In Railway Recruitment Rules, 35,600 Vacancies Approved. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.",
+      "details": "Official notification for RRB Group D Short Notice 2026-27 Out: Apply Online for 35,600 Posts; Check Vacancy, Eligibility & More. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.",
       "rushScore": 125,
       "active": true
     },
     {
-      "id": "0961f50802c7",
-      "title": "SSC GD 2027 Notification 🔥 93,139 Vacancies? कब आएगा फॉर्म | Gagan Pratap Sir",
-      "sub": "Syllabus",
-      "url": "https://ssc.gov.in",
-      "details": "Official notification for SSC GD 2027 Notification 🔥 93,139 Vacancies? कब आएगा फॉर्म | Gagan Pratap Sir. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.",
-      "rushScore": 125,
-      "active": true
-    },
-    {
-      "id": "0c947545eac2",
-      "title": "IBPS Clerk 16th Prelims Result / Score Card 2026",
-      "sub": "Result",
-      "url": "http://ibpsreg.ibps.in/csaxvijul26/scdcsay_dec26/login.php?appid=077ba71ed0df4d17f5ca8ca85d4718e4",
-      "details": "IBPS Released the Notification for Common Recruitment Process Clerks in Participating Banks XVI Exam 2026. Those candidates who are Enrolled in this IBPS Clerk CRP CSA 16th Examination can Check Prelims Result / Score Card Read the Common Recruitment Process Clerks in Participating Banks notification for recruitment eligibility, post information, selection procedure, age limit, pay scale and all other information.",
-      "rushScore": 125,
-      "active": true
-    },
-    {
-      "id": "321d4b31a675",
-      "title": "SSC GD New Vacancy 2026-27 | 93,139 Posts? | SSC GD Notification 2027 |SSC GD Exam Date & Form Date?",
+      "id": "cd70e3321c04",
+      "title": "RRB Group D Recruitment 2026: Indicative notice out for 35,600 vacancies, registrations start January 5",
       "sub": "Latest Jobs",
-      "url": "https://ssc.gov.in",
-      "details": "Official notification for SSC GD New Vacancy 2026-27 | 93,139 Posts? | SSC GD Notification 2027 |SSC GD Exam Date & Form Date?. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.",
+      "url": "https://indianrailways.gov.in",
+      "details": "Official notification for RRB Group D Recruitment 2026: Indicative notice out for 35,600 vacancies, registrations start January 5. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.",
+      "rushScore": 125,
+      "active": true
+    },
+    {
+      "id": "736349d68d21",
+      "title": "RRB Group D 2026-27 Short Notice Out | RRB Group D | 35600 Posts | Form Date | By Aditya Patel Sir",
+      "sub": "Latest Jobs",
+      "url": "https://indianrailways.gov.in",
+      "details": "Official notification for RRB Group D 2026-27 Short Notice Out | RRB Group D | 35600 Posts | Form Date | By Aditya Patel Sir. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.",
       "rushScore": 125,
       "active": true
     }
