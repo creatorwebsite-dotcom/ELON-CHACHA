@@ -1,17 +1,17 @@
 {
   "portal_brand": "SARKARI NAUKAR BANEGA",
-  "updated_at": "30 Dec 2026, 04:46:30 AM IST",
-  "last_2hr_sync_ist": "30 Dec 2026, 04:46:30 AM IST",
-  "last_2hr_sync_iso": "2026-12-30T04:46:19+05:30",
+  "updated_at": "30 Dec 2026, 10:46:07 AM IST",
+  "last_2hr_sync_ist": "30 Dec 2026, 10:46:07 AM IST",
+  "last_2hr_sync_iso": "2026-12-30T10:45:57+05:30",
   "window_days": 15,
   "pruned_posts_last_run": 3,
-  "unseen_auto_published_count": 1075,
+  "unseen_auto_published_count": 1095,
   "category_counts": {
-    "latest_jobs": 294,
-    "results": 245,
-    "admit_cards": 248,
-    "answer_keys": 108,
-    "syllabus": 93,
+    "latest_jobs": 304,
+    "results": 246,
+    "admit_cards": 251,
+    "answer_keys": 111,
+    "syllabus": 96,
     "admissions": 87
   },
   "trending_top_6": [
@@ -22,6 +22,15 @@
       "url": "https://rrb.indianrailways.gov.in/-/image/1797853203671CBT_1_publishing.pdf/examsDocuments",
       "details": "The RRB JE CBT 1 Result 2026 is being published in zone-wise PDF format along with post-wise and category-wise cut-off marks. The recruitment covers 4,487 revised vacancies under CEN No. 04/2026. Candidates can access their individual scorecards from 21 December 2026 at 5:00 PM to 5 January 2027 at 11:55 PM. The second-stage CBT is tentatively scheduled for 19 January 2027 .",
       "rushScore": 133,
+      "active": true
+    },
+    {
+      "id": "056995a0fef9",
+      "title": "SBI to recruit for 17,000 posts in FY27; announces 1,501 PO selections",
+      "sub": "Latest Jobs",
+      "url": "https://sbi.co.in/web/careers",
+      "details": "Official notification for SBI to recruit for 17,000 posts in FY27; announces 1,501 PO selections. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.",
+      "rushScore": 125,
       "active": true
     },
     {
@@ -57,15 +66,6 @@
       "sub": "Result",
       "url": "https://rrbahmedabad.gov.in/wp-content/uploads/2026/07/L1-cen-082024-result.pdf",
       "details": "Particulars Details Recruiting Body Railway Recruitment Board (RRB) Advertisement Number CEN 08/2024 Post Name Group D (Level 1 Posts) Total Vacancies 32,438 CBT Exam Dates 27 November 2025 to 10 February 2026 Candidates Appeared Approx. 1.08 crore Result Status Released Result Release Date 1st July 2026 Selection Stages CBT, PET, Document Verification, Medical Examination Official Website Respective RRB regional websites",
-      "rushScore": 125,
-      "active": true
-    },
-    {
-      "id": "6b3d8c5c8d61",
-      "title": "RRB Group D Short Notice 2026-27 Out: Apply Online for 35,600 Posts; Check Vacancy, Eligibility & More",
-      "sub": "Latest Jobs",
-      "url": "https://indianrailways.gov.in",
-      "details": "Official notification for RRB Group D Short Notice 2026-27 Out: Apply Online for 35,600 Posts; Check Vacancy, Eligibility & More. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.",
       "rushScore": 125,
       "active": true
     }
