@@ -62,6 +62,66 @@
     {
       "@context": "https://schema.org/",
       "@type": "JobPosting",
+      "title": "BARC OCES DGFS Scientific Officer Online Form 2027",
+      "description": "<p>Eligible candidates can apply online for BARC Recruitment 2027 through barcocesexam.in from 15 December 2026 to 12 January 2027 , as per the tentative schedule. Applicants can qualify for the selection interview through the BARC computer-based examination or GATE 2025, 2026 or 2027 scores. The online screening examination is tentatively scheduled for 13 and 14 March 2027.</p>",
+      "identifier": {
+        "@type": "PropertyValue",
+        "name": "SARKARI NAUKAR BANEGA",
+        "value": "8151e02d916a"
+      },
+      "datePosted": "2027-01-01",
+      "validThrough": "2026-12-15T23:59:59+05:30",
+      "employmentType": "FULL_TIME",
+      "directApply": true,
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "BARC OCES DGFS Scientific Officer",
+        "sameAs": "https://www.barc.gov.in/"
+      },
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "All India / Central",
+          "addressRegion": "All India / Central",
+          "addressCountry": "IN"
+        }
+      },
+      "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form"
+    },
+    {
+      "@context": "https://schema.org/",
+      "@type": "JobPosting",
+      "title": "Railway Recruitment Board (RRB) Annual Recruitment Calendar 2027 Released",
+      "description": "<p>Official notification for Railway Recruitment Board (RRB) Annual Recruitment Calendar 2027 Released. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.</p>",
+      "identifier": {
+        "@type": "PropertyValue",
+        "name": "SARKARI NAUKAR BANEGA",
+        "value": "8941c7454b46"
+      },
+      "datePosted": "2027-01-01",
+      "validThrough": "2027-01-31T23:59:59+05:30",
+      "employmentType": "FULL_TIME",
+      "directApply": true,
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "Railway Recruitment Board",
+        "sameAs": "https://indianrailways.gov.in"
+      },
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "All India / Central",
+          "addressRegion": "All India / Central",
+          "addressCountry": "IN"
+        }
+      },
+      "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form"
+    },
+    {
+      "@context": "https://schema.org/",
+      "@type": "JobPosting",
       "title": "RRB 35600 Group D Online Form 2027",
       "description": "<p>The Ministry of Railways is preparing to conduct a fresh Group D recruitment drive for various Level 1 posts across zonal railways and production units in India.</p>",
       "identifier": {
@@ -108,6 +168,156 @@
         "@type": "Organization",
         "name": "CRPF Paramedical Staff",
         "sameAs": "https://rect.crpf.gov.in/"
+      },
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "All India / Central",
+          "addressRegion": "All India / Central",
+          "addressCountry": "IN"
+        }
+      },
+      "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form"
+    },
+    {
+      "@context": "https://schema.org/",
+      "@type": "JobPosting",
+      "title": "Congress slams UP govt over recruitment exam irregularities, police action",
+      "description": "<p>Official notification for Congress slams UP govt over recruitment exam irregularities, police action. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.</p>",
+      "identifier": {
+        "@type": "PropertyValue",
+        "name": "SARKARI NAUKAR BANEGA",
+        "value": "72638b684c6c"
+      },
+      "datePosted": "2026-12-31",
+      "validThrough": "2027-01-31T23:59:59+05:30",
+      "employmentType": "FULL_TIME",
+      "directApply": true,
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "Congress Recruitment Board",
+        "sameAs": "https://licindia.in"
+      },
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "All India / Central",
+          "addressRegion": "All India / Central",
+          "addressCountry": "IN"
+        }
+      },
+      "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form"
+    },
+    {
+      "@context": "https://schema.org/",
+      "@type": "JobPosting",
+      "title": "Official Notification PDF — BoB LBO Recruitment 2026",
+      "description": "<p>Official notification for Official Notification PDF — BoB LBO Recruitment 2026. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.</p>",
+      "identifier": {
+        "@type": "PropertyValue",
+        "name": "SARKARI NAUKAR BANEGA",
+        "value": "48468db0cc9c"
+      },
+      "datePosted": "2026-12-31",
+      "validThrough": "2027-01-31T23:59:59+05:30",
+      "employmentType": "FULL_TIME",
+      "directApply": true,
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "Official Recruitment Board",
+        "sameAs": "https://ssc.gov.in"
+      },
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "All India / Central",
+          "addressRegion": "All India / Central",
+          "addressCountry": "IN"
+        }
+      },
+      "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form"
+    },
+    {
+      "@context": "https://schema.org/",
+      "@type": "JobPosting",
+      "title": "Uttar Pradesh Protests Intensify Over UGC Regulations & Teacher Recruitment, Police Stop Demonstrators From",
+      "description": "<p>Official notification for Uttar Pradesh Protests Intensify Over UGC Regulations &amp; Teacher Recruitment, Police Stop Demonstrators From. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.</p>",
+      "identifier": {
+        "@type": "PropertyValue",
+        "name": "SARKARI NAUKAR BANEGA",
+        "value": "8925b59dd548"
+      },
+      "datePosted": "2026-12-31",
+      "validThrough": "2027-01-31T23:59:59+05:30",
+      "employmentType": "FULL_TIME",
+      "directApply": true,
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "Uttar Recruitment Board",
+        "sameAs": "https://licindia.in"
+      },
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Uttar Pradesh",
+          "addressRegion": "Uttar Pradesh",
+          "addressCountry": "IN"
+        }
+      },
+      "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form"
+    },
+    {
+      "@context": "https://schema.org/",
+      "@type": "JobPosting",
+      "title": "BOM Generalist Officer 2025 Apply Online",
+      "description": "<p>Official notification for BOM Generalist Officer 2025 Apply Online. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.</p>",
+      "identifier": {
+        "@type": "PropertyValue",
+        "name": "SARKARI NAUKAR BANEGA",
+        "value": "ebfd23f57cf0"
+      },
+      "datePosted": "2026-12-31",
+      "validThrough": "2027-01-31T23:59:59+05:30",
+      "employmentType": "FULL_TIME",
+      "directApply": true,
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "BOM Recruitment Board",
+        "sameAs": "https://ssc.gov.in"
+      },
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "All India / Central",
+          "addressRegion": "All India / Central",
+          "addressCountry": "IN"
+        }
+      },
+      "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form"
+    },
+    {
+      "@context": "https://schema.org/",
+      "@type": "JobPosting",
+      "title": "RRB Calendar 2027 | Railway New Vacancy 2027 Calendar | RRB Exam Calendar 2027 #rrb #railway",
+      "description": "<p>Official notification for RRB Calendar 2027 | Railway New Vacancy 2027 Calendar | RRB Exam Calendar 2027 #rrb #railway. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.</p>",
+      "identifier": {
+        "@type": "PropertyValue",
+        "name": "SARKARI NAUKAR BANEGA",
+        "value": "09959dcabc8b"
+      },
+      "datePosted": "2026-12-31",
+      "validThrough": "2027-01-31T23:59:59+05:30",
+      "employmentType": "FULL_TIME",
+      "directApply": true,
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "RRB Recruitment Board",
+        "sameAs": "https://indianrailways.gov.in"
       },
       "jobLocation": {
         "@type": "Place",
@@ -334,6 +544,37 @@
     {
       "@context": "https://schema.org/",
       "@type": "JobPosting",
+      "title": "WBPSC Sub-Inspector of Schools Online Form 2026 (296 Vacancy)",
+      "description": "<p>Online applications for WBPSC Sub-Inspector of Schools open on 8 January 2027 and close on 28 January 2027 at 3 p.m., with an edit window until 5 February 2027.</p>",
+      "identifier": {
+        "@type": "PropertyValue",
+        "name": "SARKARI NAUKAR BANEGA",
+        "value": "a71a57fda182"
+      },
+      "datePosted": "2026-12-31",
+      "validThrough": "2027-01-28T23:59:59+05:30",
+      "employmentType": "FULL_TIME",
+      "directApply": true,
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "WBPSC Sub-Inspector of Schools",
+        "sameAs": "https://psc.wb.gov.in"
+      },
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Bihar",
+          "addressRegion": "Bihar",
+          "addressCountry": "IN"
+        }
+      },
+      "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form",
+      "totalJobOpenings": 296
+    },
+    {
+      "@context": "https://schema.org/",
+      "@type": "JobPosting",
       "title": "District Programme Officer, Ambedkar Nagar Anganwadi Worker Online Form 2026 (154 Vacancy)",
       "description": "<p>Office of the District Programme Officer, Ambedkar Nagar, Uttar Pradesh, has invited applications for 154 posts of Anganwadi Worker under Advt No. C-1710/जि0का0आध0/आं0बा0चयन/2026-27. Applications are accepted online until 31 December 2026.</p>",
       "identifier": {
@@ -361,6 +602,67 @@
       },
       "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form",
       "totalJobOpenings": 154
+    },
+    {
+      "@context": "https://schema.org/",
+      "@type": "JobPosting",
+      "title": "Assam Rifles Rally Recruitment Online Form 2026 | Re-Open",
+      "description": "<p>Post Title: Assam Rifles Rally Recruitment Online Form 2026 | Re-Open\nOrganization / Board: Assam Rifles Rally (Assam)\nCategory: Latest Jobs | Sector: Govt\nTotal Vacancy: 354 Posts\nRelease Date: 31 Dec 2026 | Apply Start Date: 29 Dec 2026\nLast Date to Apply: As per Official Notice | Exam Date: Notify Soon\nApplication Fee (Gen/OBC/EWS): General / OBC / EWS : 100/\nApplication Fee (SC/ST/PH): SC / ST : 0/\nAge Limit: Minimum Age : 18 Years | Maximum Age : 23-25 Years (Post Wise)\nQualification Summary: 31 December 2026 | 02:40 PM</p>",
+      "identifier": {
+        "@type": "PropertyValue",
+        "name": "SARKARI NAUKAR BANEGA",
+        "value": "001e3b094cd2"
+      },
+      "datePosted": "2026-12-31",
+      "validThrough": "2027-01-31T23:59:59+05:30",
+      "employmentType": "FULL_TIME",
+      "directApply": true,
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "Assam Rifles Rally",
+        "sameAs": "https://www.assamrifles.gov.in/"
+      },
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Assam",
+          "addressRegion": "Assam",
+          "addressCountry": "IN"
+        }
+      },
+      "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form",
+      "totalJobOpenings": 354
+    },
+    {
+      "@context": "https://schema.org/",
+      "@type": "JobPosting",
+      "title": "Bank of Maharashtra Generalist Officer Online Form 2026 – Date Extend",
+      "description": "<p>Application Fee For General, OBC, EWS : ₹ 1180/- For SC / ST, PwBD : ₹ 118- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet</p>",
+      "identifier": {
+        "@type": "PropertyValue",
+        "name": "SARKARI NAUKAR BANEGA",
+        "value": "2c6103067e29"
+      },
+      "datePosted": "2026-12-31",
+      "validThrough": "2027-01-14T23:59:59+05:30",
+      "employmentType": "FULL_TIME",
+      "directApply": true,
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "Bank of Maharashtra Generalist Officer",
+        "sameAs": "https://bankofmaharashtra.in/"
+      },
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Maharashtra",
+          "addressRegion": "Maharashtra",
+          "addressCountry": "IN"
+        }
+      },
+      "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form"
     },
     {
       "@context": "https://schema.org/",
@@ -458,6 +760,68 @@
     {
       "@context": "https://schema.org/",
       "@type": "JobPosting",
+      "title": "UKPSC Junior Engineer Service Exam Online Form 2026-27",
+      "description": "<p>Uttarakhand Public Service Commission has released the notification for the recruitment of Junior Engineer Service Exam 2026. Those Candidates Are Interested to the Following UKPSC Junior Engineer Service Exam 2026 Vacancy Can Apply Online from 30/12/2026 to 19/01/2027. See the advertisement for information related to age limit, syllabus, Department wise post, selection procedure, pay scale in UKPSC Junior Engineer Service Exam Recruitment 2026.</p>",
+      "identifier": {
+        "@type": "PropertyValue",
+        "name": "SARKARI NAUKAR BANEGA",
+        "value": "daa5cc61d503"
+      },
+      "datePosted": "2026-12-31",
+      "validThrough": "2027-01-31T23:59:59+05:30",
+      "employmentType": "FULL_TIME",
+      "directApply": true,
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "UKPSC Junior Engineer Service Exam",
+        "sameAs": "http://www.psc.uk.gov.in/"
+      },
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Karnataka",
+          "addressRegion": "Karnataka",
+          "addressCountry": "IN"
+        }
+      },
+      "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form",
+      "totalJobOpenings": 289
+    },
+    {
+      "@context": "https://schema.org/",
+      "@type": "JobPosting",
+      "title": "OPSC Various Posts Online Form 2026 (187 Vacancy)",
+      "description": "<p>Odisha Public Service Commission (OPSC), Kataka, has invited applications for 187 posts in 11 roles under Advt No. 17 OF 2026-27. The posts include Odisha Administrative Service, Group-A (Junior Branch), Odisha Finance Service, Group-A (Junior Branch), Odisha Police Service, Group-A (Junior Branch), Odisha Revenue Service, Group-B and 7 more. The online application is open from 18 January 2027 to 10 February 2027.</p>",
+      "identifier": {
+        "@type": "PropertyValue",
+        "name": "SARKARI NAUKAR BANEGA",
+        "value": "408a8a8db08d"
+      },
+      "datePosted": "2026-12-31",
+      "validThrough": "2027-02-10T23:59:59+05:30",
+      "employmentType": "FULL_TIME",
+      "directApply": true,
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "OPSC Various Posts",
+        "sameAs": "https://opsc.gov.in"
+      },
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Odisha",
+          "addressRegion": "Odisha",
+          "addressCountry": "IN"
+        }
+      },
+      "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form",
+      "totalJobOpenings": 187
+    },
+    {
+      "@context": "https://schema.org/",
+      "@type": "JobPosting",
       "title": "UKPSC Junior Engineer Online Form 2027",
       "description": "<p>Application Fee For General / OBC (Uttarakhand) : ₹ 316.36/- For SC / ST : ₹ 166.36 /- For PH Candidates : ₹ 166.36/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet</p>",
       "identifier": {
@@ -519,6 +883,96 @@
     {
       "@context": "https://schema.org/",
       "@type": "JobPosting",
+      "title": "UKPSC Assistant Engineer Online Form 2027",
+      "description": "<p>Application Fee For General / OBC (Uttarakhand) : ₹ 316.36/- For SC / ST : ₹ 166.36 /- For PH Candidates : ₹ 166.36/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet</p>",
+      "identifier": {
+        "@type": "PropertyValue",
+        "name": "SARKARI NAUKAR BANEGA",
+        "value": "4582e1fe8d37"
+      },
+      "datePosted": "2026-12-31",
+      "validThrough": "2027-01-19T23:59:59+05:30",
+      "employmentType": "FULL_TIME",
+      "directApply": true,
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "UKPSC Assistant Engineer",
+        "sameAs": "https://psc.uk.gov.in/"
+      },
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Karnataka",
+          "addressRegion": "Karnataka",
+          "addressCountry": "IN"
+        }
+      },
+      "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form"
+    },
+    {
+      "@context": "https://schema.org/",
+      "@type": "JobPosting",
+      "title": "Uttarakhand UKPSC RO / ARO Online Form 2027",
+      "description": "<p>Post Title: Uttarakhand UKPSC RO / ARO Online Form 2027\nOrganization / Board: Uttarakhand UKPSC RO / ARO (Karnataka)\nCategory: Latest Jobs | Sector: Govt\nTotal Vacancy: Various Posts\nRelease Date: 31 Dec 2026 | Apply Start Date: 03 Feb 2027\nLast Date to Apply: As per Official Notice | Exam Date: 03 Feb 2027\nApplication Fee (Gen/OBC/EWS): General / OBC /: 166.36 /\nApplication Fee (SC/ST/PH): SC / ST / PH /EWS : 76.36 /\nAge Limit: Minimum Age : 21 Years | Maximum Age : 42 Years\nQualification Summary: 31 December 2026 | 07:05 PM</p>",
+      "identifier": {
+        "@type": "PropertyValue",
+        "name": "SARKARI NAUKAR BANEGA",
+        "value": "cc0ed1b8c263"
+      },
+      "datePosted": "2026-12-31",
+      "validThrough": "2027-01-31T23:59:59+05:30",
+      "employmentType": "FULL_TIME",
+      "directApply": true,
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "Uttarakhand UKPSC RO / ARO",
+        "sameAs": "https://psc.uk.gov.in/candidate-corner/recruitment"
+      },
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Karnataka",
+          "addressRegion": "Karnataka",
+          "addressCountry": "IN"
+        }
+      },
+      "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form"
+    },
+    {
+      "@context": "https://schema.org/",
+      "@type": "JobPosting",
+      "title": "Delhi DSSSB Nursing Officer and Other Post Online Form 2027",
+      "description": "<p>Delhi Subordinate Service Selection Board (DSSSB) has released Nursing Officer and Other Post Exam 2027 Notification. Those candidates who are interested in this Delhi DSSSB Various Post Exam can Apply Online from 07/01/2027 to 05/02/2027 . Read the notification for Delhi DSSSB Various Post Exam, eligibility, Document Required, age limit, How to Apply and all other information.</p>",
+      "identifier": {
+        "@type": "PropertyValue",
+        "name": "SARKARI NAUKAR BANEGA",
+        "value": "09731fbd2602"
+      },
+      "datePosted": "2026-12-31",
+      "validThrough": "2027-01-31T23:59:59+05:30",
+      "employmentType": "FULL_TIME",
+      "directApply": true,
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "Delhi DSSSB Nursing Officer and Other Post",
+        "sameAs": "https://dsssb.delhi.gov.in/dsssb-vacancies"
+      },
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Delhi",
+          "addressRegion": "Delhi",
+          "addressCountry": "IN"
+        }
+      },
+      "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form"
+    },
+    {
+      "@context": "https://schema.org/",
+      "@type": "JobPosting",
       "title": "Bank Estates & Facilities Recruitment Campaign — Southport NHS Job",
       "description": "<p>Official notification for Bank Estates &amp; Facilities Recruitment Campaign — Southport NHS Job. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.</p>",
       "identifier": {
@@ -545,6 +999,37 @@
         }
       },
       "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form"
+    },
+    {
+      "@context": "https://schema.org/",
+      "@type": "JobPosting",
+      "title": "WBP Constable Notification 2027 Out For 11056 Posts at psc.wb.gov.in, Online Form, Male & Female Vacancy",
+      "description": "<p>Official notification for WBP Constable Notification 2027 Out For 11056 Posts at psc.wb.gov.in, Online Form, Male &amp; Female Vacancy. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.</p>",
+      "identifier": {
+        "@type": "PropertyValue",
+        "name": "SARKARI NAUKAR BANEGA",
+        "value": "bba156ca4959"
+      },
+      "datePosted": "2026-12-30",
+      "validThrough": "2027-01-31T23:59:59+05:30",
+      "employmentType": "FULL_TIME",
+      "directApply": true,
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "WBP Recruitment Board",
+        "sameAs": "https://indiapostgdsonline.gov.in"
+      },
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "West Bengal",
+          "addressRegion": "West Bengal",
+          "addressCountry": "IN"
+        }
+      },
+      "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form",
+      "totalJobOpenings": 11056
     },
     {
       "@context": "https://schema.org/",
@@ -791,6 +1276,36 @@
     {
       "@context": "https://schema.org/",
       "@type": "JobPosting",
+      "title": "बड़ी खुशखबरी!Bihar Police Vacancy 2027🔥| 35% महिला आरक्षण पर बड़ा फैसला|22010 सिपाही व 5500 ड्राइवर",
+      "description": "<p>Official notification for बड़ी खुशखबरी!Bihar Police Vacancy 2027🔥| 35% महिला आरक्षण पर बड़ा फैसला|22010 सिपाही व 5500 ड्राइवर. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.</p>",
+      "identifier": {
+        "@type": "PropertyValue",
+        "name": "SARKARI NAUKAR BANEGA",
+        "value": "1e355ccb723a"
+      },
+      "datePosted": "2026-12-30",
+      "validThrough": "2027-01-31T23:59:59+05:30",
+      "employmentType": "FULL_TIME",
+      "directApply": true,
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "बड़ी Recruitment Board",
+        "sameAs": "https://licindia.in"
+      },
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Bihar",
+          "addressRegion": "Bihar",
+          "addressCountry": "IN"
+        }
+      },
+      "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form"
+    },
+    {
+      "@context": "https://schema.org/",
+      "@type": "JobPosting",
       "title": "BBMB Recruitment 2026, 2,458 Posts Approved, 1,318 Vacancies to Be Advertised Soon",
       "description": "<p>Official notification for BBMB Recruitment 2026, 2,458 Posts Approved, 1,318 Vacancies to Be Advertised Soon. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.</p>",
       "identifier": {
@@ -965,6 +1480,36 @@
           "@type": "PostalAddress",
           "addressLocality": "West Bengal",
           "addressRegion": "West Bengal",
+          "addressCountry": "IN"
+        }
+      },
+      "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form"
+    },
+    {
+      "@context": "https://schema.org/",
+      "@type": "JobPosting",
+      "title": "Advertisement. No.: AIIMS/JDH/SPH/MKG/RES/2026/318 Dated: 29/12/2026 RESEARCH PROJECT RECRUITMENT NOTICE Project Name: Gener",
+      "description": "<p>Official notification for Advertisement. No.: AIIMS/JDH/SPH/MKG/RES/2026/318 Dated: 29/12/2026 RESEARCH PROJECT RECRUITMENT NOTICE Project Name: Gener. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.</p>",
+      "identifier": {
+        "@type": "PropertyValue",
+        "name": "SARKARI NAUKAR BANEGA",
+        "value": "15ff11d5eb59"
+      },
+      "datePosted": "2026-12-30",
+      "validThrough": "2026-12-29T23:59:59+05:30",
+      "employmentType": "FULL_TIME",
+      "directApply": true,
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "Advertisement. Recruitment Board",
+        "sameAs": "https://aiimsexams.ac.in"
+      },
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "All India / Central",
+          "addressRegion": "All India / Central",
           "addressCountry": "IN"
         }
       },
@@ -1789,553 +2334,6 @@
       },
       "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form",
       "totalJobOpenings": 35600
-    },
-    {
-      "@context": "https://schema.org/",
-      "@type": "JobPosting",
-      "title": "Night meetings and how courts settled recruitment, promotions power struggle between Kanja, commission https://zurl.co/STpt9",
-      "description": "<p>Official notification for Night meetings and how courts settled recruitment, promotions power struggle between Kanja, commission https://zurl.co/STpt9. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.</p>",
-      "identifier": {
-        "@type": "PropertyValue",
-        "name": "SARKARI NAUKAR BANEGA",
-        "value": "8af51b8c3e40"
-      },
-      "datePosted": "2026-12-29",
-      "validThrough": "2027-01-29T23:59:59+05:30",
-      "employmentType": "FULL_TIME",
-      "directApply": true,
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "Night Recruitment Board",
-        "sameAs": "https://ssc.gov.in"
-      },
-      "jobLocation": {
-        "@type": "Place",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "All India / Central",
-          "addressRegion": "All India / Central",
-          "addressCountry": "IN"
-        }
-      },
-      "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form"
-    },
-    {
-      "@context": "https://schema.org/",
-      "@type": "JobPosting",
-      "title": "RRB Station Master Vacancy 2026🔥| RRB Station Master Science Class 2026| RRB Station Master Science",
-      "description": "<p>Official notification for RRB Station Master Vacancy 2026🔥| RRB Station Master Science Class 2026| RRB Station Master Science. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.</p>",
-      "identifier": {
-        "@type": "PropertyValue",
-        "name": "SARKARI NAUKAR BANEGA",
-        "value": "54ce6c6ac48f"
-      },
-      "datePosted": "2026-12-29",
-      "validThrough": "2027-01-28T23:59:59+05:30",
-      "employmentType": "FULL_TIME",
-      "directApply": true,
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "RRB Recruitment Board",
-        "sameAs": "https://indianrailways.gov.in"
-      },
-      "jobLocation": {
-        "@type": "Place",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "All India / Central",
-          "addressRegion": "All India / Central",
-          "addressCountry": "IN"
-        }
-      },
-      "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form"
-    },
-    {
-      "@context": "https://schema.org/",
-      "@type": "JobPosting",
-      "title": "JKSSB Police Constable Recruitment: Notification Out for 2644 Vacancies, Check Details",
-      "description": "<p>Official notification for JKSSB Police Constable Recruitment: Notification Out for 2644 Vacancies, Check Details. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.</p>",
-      "identifier": {
-        "@type": "PropertyValue",
-        "name": "SARKARI NAUKAR BANEGA",
-        "value": "7d1c8d575af3"
-      },
-      "datePosted": "2026-12-29",
-      "validThrough": "2027-01-28T23:59:59+05:30",
-      "employmentType": "FULL_TIME",
-      "directApply": true,
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "JKSSB Recruitment Board",
-        "sameAs": "https://licindia.in"
-      },
-      "jobLocation": {
-        "@type": "Place",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "All India / Central",
-          "addressRegion": "All India / Central",
-          "addressCountry": "IN"
-        }
-      },
-      "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form",
-      "totalJobOpenings": 2644
-    },
-    {
-      "@context": "https://schema.org/",
-      "@type": "JobPosting",
-      "title": "RRB Group D Recruitment 2026 Notice: 35,600 Vacancies Announced; Check Post-Wise Vacancy Details",
-      "description": "<p>Official notification for RRB Group D Recruitment 2026 Notice: 35,600 Vacancies Announced; Check Post-Wise Vacancy Details. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.</p>",
-      "identifier": {
-        "@type": "PropertyValue",
-        "name": "SARKARI NAUKAR BANEGA",
-        "value": "09fb7577462e"
-      },
-      "datePosted": "2026-12-29",
-      "validThrough": "2027-01-28T23:59:59+05:30",
-      "employmentType": "FULL_TIME",
-      "directApply": true,
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "RRB Recruitment Board",
-        "sameAs": "https://indianrailways.gov.in"
-      },
-      "jobLocation": {
-        "@type": "Place",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "All India / Central",
-          "addressRegion": "All India / Central",
-          "addressCountry": "IN"
-        }
-      },
-      "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form",
-      "totalJobOpenings": 35600
-    },
-    {
-      "@context": "https://schema.org/",
-      "@type": "JobPosting",
-      "title": "Andhra Police Recruitment Applicants Can Edit Forms From Dec. 30.",
-      "description": "<p>Official notification for Andhra Police Recruitment Applicants Can Edit Forms From Dec. 30.. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.</p>",
-      "identifier": {
-        "@type": "PropertyValue",
-        "name": "SARKARI NAUKAR BANEGA",
-        "value": "10bedb847075"
-      },
-      "datePosted": "2026-12-29",
-      "validThrough": "2027-01-28T23:59:59+05:30",
-      "employmentType": "FULL_TIME",
-      "directApply": true,
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "Andhra Recruitment Board",
-        "sameAs": "https://licindia.in"
-      },
-      "jobLocation": {
-        "@type": "Place",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "All India / Central",
-          "addressRegion": "All India / Central",
-          "addressCountry": "IN"
-        }
-      },
-      "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form"
-    },
-    {
-      "@context": "https://schema.org/",
-      "@type": "JobPosting",
-      "title": "JK Police Constable Recruitment 2026 Notification Out for 1346 Posts, Apply from 8 Feb",
-      "description": "<p>Official notification for JK Police Constable Recruitment 2026 Notification Out for 1346 Posts, Apply from 8 Feb. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.</p>",
-      "identifier": {
-        "@type": "PropertyValue",
-        "name": "SARKARI NAUKAR BANEGA",
-        "value": "54dea9bfa844"
-      },
-      "datePosted": "2026-12-29",
-      "validThrough": "2027-01-28T23:59:59+05:30",
-      "employmentType": "FULL_TIME",
-      "directApply": true,
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "JK Recruitment Board",
-        "sameAs": "https://licindia.in"
-      },
-      "jobLocation": {
-        "@type": "Place",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "All India / Central",
-          "addressRegion": "All India / Central",
-          "addressCountry": "IN"
-        }
-      },
-      "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form",
-      "totalJobOpenings": 1346
-    },
-    {
-      "@context": "https://schema.org/",
-      "@type": "JobPosting",
-      "title": "Recruitment of 596 Administrative Officers (Scale-I)",
-      "description": "<p>Official notification for Recruitment of 596 Administrative Officers (Scale-I). Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.</p>",
-      "identifier": {
-        "@type": "PropertyValue",
-        "name": "SARKARI NAUKAR BANEGA",
-        "value": "9432fbd368c4"
-      },
-      "datePosted": "2026-12-29",
-      "validThrough": "2027-01-29T23:59:59+05:30",
-      "employmentType": "FULL_TIME",
-      "directApply": true,
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "Recruitment Recruitment Board",
-        "sameAs": "https://ssc.gov.in"
-      },
-      "jobLocation": {
-        "@type": "Place",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "All India / Central",
-          "addressRegion": "All India / Central",
-          "addressCountry": "IN"
-        }
-      },
-      "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form"
-    },
-    {
-      "@context": "https://schema.org/",
-      "@type": "JobPosting",
-      "title": "Punjab Police Recruitment 2027 | 5500 Constable+450 ASI | Notification ਕਦੋਂ? Syllabus & Exam Pattern",
-      "description": "<p>Official notification for Punjab Police Recruitment 2027 | 5500 Constable+450 ASI | Notification ਕਦੋਂ? Syllabus &amp; Exam Pattern. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.</p>",
-      "identifier": {
-        "@type": "PropertyValue",
-        "name": "SARKARI NAUKAR BANEGA",
-        "value": "269303a55077"
-      },
-      "datePosted": "2026-12-29",
-      "validThrough": "2027-01-28T23:59:59+05:30",
-      "employmentType": "FULL_TIME",
-      "directApply": true,
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "Punjab Recruitment Board",
-        "sameAs": "https://licindia.in"
-      },
-      "jobLocation": {
-        "@type": "Place",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "Punjab",
-          "addressRegion": "Punjab",
-          "addressCountry": "IN"
-        }
-      },
-      "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form"
-    },
-    {
-      "@context": "https://schema.org/",
-      "@type": "JobPosting",
-      "title": "Brooklyn Center Police Emphasize Ethical Decision-Making, Transparency and Recruitment",
-      "description": "<p>Official notification for Brooklyn Center Police Emphasize Ethical Decision-Making, Transparency and Recruitment. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.</p>",
-      "identifier": {
-        "@type": "PropertyValue",
-        "name": "SARKARI NAUKAR BANEGA",
-        "value": "38a761f30c89"
-      },
-      "datePosted": "2026-12-29",
-      "validThrough": "2027-01-29T23:59:59+05:30",
-      "employmentType": "FULL_TIME",
-      "directApply": true,
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "Brooklyn Recruitment Board",
-        "sameAs": "https://licindia.in"
-      },
-      "jobLocation": {
-        "@type": "Place",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "All India / Central",
-          "addressRegion": "All India / Central",
-          "addressCountry": "IN"
-        }
-      },
-      "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form"
-    },
-    {
-      "@context": "https://schema.org/",
-      "@type": "JobPosting",
-      "title": "Haryana plans recruitment of over 20,000 person…",
-      "description": "<p>Official notification for Haryana plans recruitment of over 20,000 person…. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.</p>",
-      "identifier": {
-        "@type": "PropertyValue",
-        "name": "SARKARI NAUKAR BANEGA",
-        "value": "cb9e7c5be5c9"
-      },
-      "datePosted": "2026-12-29",
-      "validThrough": "2027-01-28T23:59:59+05:30",
-      "employmentType": "FULL_TIME",
-      "directApply": true,
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "Haryana Recruitment Board",
-        "sameAs": "https://ssc.gov.in"
-      },
-      "jobLocation": {
-        "@type": "Place",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "Haryana",
-          "addressRegion": "Haryana",
-          "addressCountry": "IN"
-        }
-      },
-      "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form"
-    },
-    {
-      "@context": "https://schema.org/",
-      "@type": "JobPosting",
-      "title": "MP Police Constable Admit Card",
-      "description": "<p>Official notification for MP Police Constable Admit Card. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.</p>",
-      "identifier": {
-        "@type": "PropertyValue",
-        "name": "SARKARI NAUKAR BANEGA",
-        "value": "5d2b79bd83ed"
-      },
-      "datePosted": "2026-12-29",
-      "validThrough": "2027-01-28T23:59:59+05:30",
-      "employmentType": "FULL_TIME",
-      "directApply": true,
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "MP Recruitment Board",
-        "sameAs": "https://licindia.in"
-      },
-      "jobLocation": {
-        "@type": "Place",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "Madhya Pradesh",
-          "addressRegion": "Madhya Pradesh",
-          "addressCountry": "IN"
-        }
-      },
-      "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form"
-    },
-    {
-      "@context": "https://schema.org/",
-      "@type": "JobPosting",
-      "title": "Police Recruitment Applicants Can Edit Forms From Dec. 30",
-      "description": "<p>Official notification for Police Recruitment Applicants Can Edit Forms From Dec. 30. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.</p>",
-      "identifier": {
-        "@type": "PropertyValue",
-        "name": "SARKARI NAUKAR BANEGA",
-        "value": "1ba74ccbb9b4"
-      },
-      "datePosted": "2026-12-29",
-      "validThrough": "2027-01-28T23:59:59+05:30",
-      "employmentType": "FULL_TIME",
-      "directApply": true,
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "Police Recruitment Board",
-        "sameAs": "https://licindia.in"
-      },
-      "jobLocation": {
-        "@type": "Place",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "All India / Central",
-          "addressRegion": "All India / Central",
-          "addressCountry": "IN"
-        }
-      },
-      "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form"
-    },
-    {
-      "@context": "https://schema.org/",
-      "@type": "JobPosting",
-      "title": "CGSSB Constable Online Form 2026 (5659 Vacancy)",
-      "description": "<p>Chhattisgarh Staff Selection Board (CGSSB), Raipur has released the CGSSB Group 4 Recruitment 2026 notification for 5,659 posts under the Group-4, Class III (Uniformed Services) recruitment examination (G40027). The recruitment includes Constable (General Duty), Jail Prahari, Excise Constable, Band Constable, Mounted Constable, Dog Squad Constable and Class IV Sipahi posts in various Chhattisgarh Government departments.</p>",
-      "identifier": {
-        "@type": "PropertyValue",
-        "name": "SARKARI NAUKAR BANEGA",
-        "value": "4de1c64232ce"
-      },
-      "datePosted": "2026-12-29",
-      "validThrough": "2027-01-21T23:59:59+05:30",
-      "employmentType": "FULL_TIME",
-      "directApply": true,
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "CGSSB Constable",
-        "sameAs": "https://cgssb.cgstate.gov.in/"
-      },
-      "jobLocation": {
-        "@type": "Place",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "All India / Central",
-          "addressRegion": "All India / Central",
-          "addressCountry": "IN"
-        }
-      },
-      "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form",
-      "totalJobOpenings": 5659
-    },
-    {
-      "@context": "https://schema.org/",
-      "@type": "JobPosting",
-      "title": "UP Police SI Online Form (1668 Posts)",
-      "description": "<p>Application Fee For General/ EWS/ OBC : ₹ 500/- For SC / ST : ₹ 400/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet</p>",
-      "identifier": {
-        "@type": "PropertyValue",
-        "name": "SARKARI NAUKAR BANEGA",
-        "value": "7545417c860a"
-      },
-      "datePosted": "2026-12-29",
-      "validThrough": "2027-01-04T23:59:59+05:30",
-      "employmentType": "FULL_TIME",
-      "directApply": true,
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "UP Police SI",
-        "sameAs": "https://uppbpb.gov.in/Home/Index"
-      },
-      "jobLocation": {
-        "@type": "Place",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "Uttar Pradesh",
-          "addressRegion": "Uttar Pradesh",
-          "addressCountry": "IN"
-        }
-      },
-      "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form",
-      "totalJobOpenings": 1668
-    },
-    {
-      "@context": "https://schema.org/",
-      "@type": "JobPosting",
-      "title": "UP Police SI Online Form 2026 (1668 Posts)",
-      "description": "<p>Application Fee For General/ EWS/ OBC : ₹ 500/- For SC / ST : ₹ 400/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet</p>",
-      "identifier": {
-        "@type": "PropertyValue",
-        "name": "SARKARI NAUKAR BANEGA",
-        "value": "ede4a8dc00c2"
-      },
-      "datePosted": "2026-12-29",
-      "validThrough": "2027-01-04T23:59:59+05:30",
-      "employmentType": "FULL_TIME",
-      "directApply": true,
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "UP Police SI",
-        "sameAs": "https://uppbpb.gov.in/Home/Index"
-      },
-      "jobLocation": {
-        "@type": "Place",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "Uttar Pradesh",
-          "addressRegion": "Uttar Pradesh",
-          "addressCountry": "IN"
-        }
-      },
-      "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form",
-      "totalJobOpenings": 1668
-    },
-    {
-      "@context": "https://schema.org/",
-      "@type": "JobPosting",
-      "title": "PSPCL Lineman Apprentice Online Form 2026 – Last Date Today",
-      "description": "<p>Application Fee For Gen/ OBC/ EWS : ₹ 1416/- For SC/ ST/ PWD : ₹ 708/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet</p>",
-      "identifier": {
-        "@type": "PropertyValue",
-        "name": "SARKARI NAUKAR BANEGA",
-        "value": "9a35b9c7b6d2"
-      },
-      "datePosted": "2026-12-29",
-      "validThrough": "2026-12-29T23:59:59+05:30",
-      "employmentType": "FULL_TIME",
-      "directApply": true,
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "PSPCL Lineman Apprentice",
-        "sameAs": "https://pspcl.in/Recruitment"
-      },
-      "jobLocation": {
-        "@type": "Place",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "All India / Central",
-          "addressRegion": "All India / Central",
-          "addressCountry": "IN"
-        }
-      },
-      "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form"
-    },
-    {
-      "@context": "https://schema.org/",
-      "@type": "JobPosting",
-      "title": "SJHIFM Various Posts Recruitment 2026 (26 Vacancy)",
-      "description": "<p>The official notification does not specify the age limit or the application fee.</p>",
-      "identifier": {
-        "@type": "PropertyValue",
-        "name": "SARKARI NAUKAR BANEGA",
-        "value": "1f0b47fa5e4d"
-      },
-      "datePosted": "2026-12-29",
-      "validThrough": "2027-01-20T23:59:59+05:30",
-      "employmentType": "FULL_TIME",
-      "directApply": true,
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "SJHIFM Various Posts",
-        "sameAs": "https://sjhifm.finhry.gov.in"
-      },
-      "jobLocation": {
-        "@type": "Place",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "Haryana",
-          "addressRegion": "Haryana",
-          "addressCountry": "IN"
-        }
-      },
-      "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form",
-      "totalJobOpenings": 26
-    },
-    {
-      "@context": "https://schema.org/",
-      "@type": "JobPosting",
-      "title": "SSC GD New Vacancy 2027 | 10th Pass Govt Job for Male, Female | Form Date, Age Limit, Qualification",
-      "description": "<p>Official notification for SSC GD New Vacancy 2027 | 10th Pass Govt Job for Male, Female | Form Date, Age Limit, Qualification. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.</p>",
-      "identifier": {
-        "@type": "PropertyValue",
-        "name": "SARKARI NAUKAR BANEGA",
-        "value": "309963151ac6"
-      },
-      "datePosted": "2026-12-28",
-      "validThrough": "2027-01-28T23:59:59+05:30",
-      "employmentType": "FULL_TIME",
-      "directApply": true,
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "SSC Recruitment Board",
-        "sameAs": "https://ssc.gov.in"
-      },
-      "jobLocation": {
-        "@type": "Place",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "All India / Central",
-          "addressRegion": "All India / Central",
-          "addressCountry": "IN"
-        }
-      },
-      "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form"
     }
   ]
 }
