@@ -1,17 +1,17 @@
 {
   "portal_brand": "SARKARI NAUKAR BANEGA",
-  "updated_at": "31 Dec 2026, 02:12:07 AM IST",
-  "last_2hr_sync_ist": "31 Dec 2026, 02:12:07 AM IST",
-  "last_2hr_sync_iso": "2026-12-31T02:11:57+05:30",
+  "updated_at": "31 Dec 2026, 07:47:54 AM IST",
+  "last_2hr_sync_ist": "31 Dec 2026, 07:47:54 AM IST",
+  "last_2hr_sync_iso": "2026-12-31T07:47:44+05:30",
   "window_days": 15,
-  "pruned_posts_last_run": 113,
-  "unseen_auto_published_count": 1078,
+  "pruned_posts_last_run": 2,
+  "unseen_auto_published_count": 1088,
   "category_counts": {
-    "latest_jobs": 298,
-    "results": 230,
-    "admit_cards": 253,
-    "answer_keys": 112,
-    "syllabus": 95,
+    "latest_jobs": 301,
+    "results": 231,
+    "admit_cards": 256,
+    "answer_keys": 114,
+    "syllabus": 96,
     "admissions": 90
   },
   "trending_top_6": [
@@ -22,6 +22,15 @@
       "url": "https://rrb.indianrailways.gov.in/-/image/1797853203671CBT_1_publishing.pdf/examsDocuments",
       "details": "The RRB JE CBT 1 Result 2026 is being published in zone-wise PDF format along with post-wise and category-wise cut-off marks. The recruitment covers 4,487 revised vacancies under CEN No. 04/2026. Candidates can access their individual scorecards from 21 December 2026 at 5:00 PM to 5 January 2027 at 11:55 PM. The second-stage CBT is tentatively scheduled for 19 January 2027 .",
       "rushScore": 133,
+      "active": true
+    },
+    {
+      "id": "1bc18515be27",
+      "title": "RRB 35600 Group D Online Form 2027",
+      "sub": "Latest Jobs",
+      "url": "https://rrb.indianrailways.gov.in/",
+      "details": "The Ministry of Railways is preparing to conduct a fresh Group D recruitment drive for various Level 1 posts across zonal railways and production units in India.",
+      "rushScore": 125,
       "active": true
     },
     {
@@ -57,15 +66,6 @@
       "sub": "Answer Key",
       "url": "https://indianrailways.gov.in",
       "details": "Official notification for Railway RRB ALP CEN 01/2026 CBT-I Result/ Cutoff/ Score Card: Out: Out for 14627 Posts #RRBALP2026. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.",
-      "rushScore": 125,
-      "active": true
-    },
-    {
-      "id": "7062d2679d0d",
-      "title": "RRB Group D Recruitment 2026: 35,600 Vacancies Announced; Check Dates, Eligibility, Salary, and How to Apply?",
-      "sub": "Latest Jobs",
-      "url": "https://indianrailways.gov.in",
-      "details": "Official notification for RRB Group D Recruitment 2026: 35,600 Vacancies Announced; Check Dates, Eligibility, Salary, and How to Apply?. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.",
       "rushScore": 125,
       "active": true
     }
