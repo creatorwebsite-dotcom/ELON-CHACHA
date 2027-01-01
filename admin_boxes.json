@@ -1,18 +1,18 @@
 {
   "portal_brand": "SARKARI NAUKAR BANEGA",
-  "updated_at": "01 Jan 2027, 06:47:08 AM IST",
-  "last_2hr_sync_ist": "01 Jan 2027, 06:47:08 AM IST",
-  "last_2hr_sync_iso": "2027-01-01T06:46:54+05:30",
+  "updated_at": "01 Jan 2027, 02:59:17 PM IST",
+  "last_2hr_sync_ist": "01 Jan 2027, 02:59:17 PM IST",
+  "last_2hr_sync_iso": "2027-01-01T14:59:00+05:30",
   "window_days": 15,
-  "pruned_posts_last_run": 4,
-  "unseen_auto_published_count": 1131,
+  "pruned_posts_last_run": 67,
+  "unseen_auto_published_count": 1100,
   "category_counts": {
-    "latest_jobs": 315,
-    "results": 249,
-    "admit_cards": 254,
-    "answer_keys": 114,
-    "syllabus": 99,
-    "admissions": 100
+    "latest_jobs": 313,
+    "results": 248,
+    "admit_cards": 243,
+    "answer_keys": 109,
+    "syllabus": 86,
+    "admissions": 101
   },
   "trending_top_6": [
     {
@@ -22,6 +22,15 @@
       "url": "https://rrb.indianrailways.gov.in/-/image/1797853203671CBT_1_publishing.pdf/examsDocuments",
       "details": "The RRB JE CBT 1 Result 2026 is being published in zone-wise PDF format along with post-wise and category-wise cut-off marks. The recruitment covers 4,487 revised vacancies under CEN No. 04/2026. Candidates can access their individual scorecards from 21 December 2026 at 5:00 PM to 5 January 2027 at 11:55 PM. The second-stage CBT is tentatively scheduled for 19 January 2027 .",
       "rushScore": 133,
+      "active": true
+    },
+    {
+      "id": "0a169413ecde",
+      "title": "RRB Group D Notification 2026-27 Out, Short Notice PDF (CEN 10/2026), 35600 Vacancy, Exam Dates",
+      "sub": "Latest Jobs",
+      "url": "https://indianrailways.gov.in",
+      "details": "Official notification for RRB Group D Notification 2026-27 Out, Short Notice PDF (CEN 10/2026), 35600 Vacancy, Exam Dates. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.",
+      "rushScore": 125,
       "active": true
     },
     {
@@ -57,15 +66,6 @@
       "sub": "Latest Jobs",
       "url": "https://sbi.co.in/web/careers",
       "details": "Official notification for SBI to recruit for 17,000 posts in FY27; announces 1,501 PO selections. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.",
-      "rushScore": 125,
-      "active": true
-    },
-    {
-      "id": "6f889fa8c250",
-      "title": "Railway RRB ALP CEN 01/2026 CBT-I Result/ Cutoff/ Score Card: Out: Out for 14627 Posts #RRBALP2026",
-      "sub": "Answer Key",
-      "url": "https://indianrailways.gov.in",
-      "details": "Official notification for Railway RRB ALP CEN 01/2026 CBT-I Result/ Cutoff/ Score Card: Out: Out for 14627 Posts #RRBALP2026. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.",
       "rushScore": 125,
       "active": true
     }
