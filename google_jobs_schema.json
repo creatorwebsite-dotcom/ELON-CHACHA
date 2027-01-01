@@ -303,6 +303,36 @@
     {
       "@context": "https://schema.org/",
       "@type": "JobPosting",
+      "title": "RRB ANNUAL CALENDAR 2027 OUT | RAILWAY UPCOMING VACANCY 2027 | ALP, JE, NTPC, GROUP D | PARMAR SIR",
+      "description": "<p>Official notification for RRB ANNUAL CALENDAR 2027 OUT | RAILWAY UPCOMING VACANCY 2027 | ALP, JE, NTPC, GROUP D | PARMAR SIR. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.</p>",
+      "identifier": {
+        "@type": "PropertyValue",
+        "name": "SARKARI NAUKAR BANEGA",
+        "value": "bfbcf088b3f7"
+      },
+      "datePosted": "2026-12-31",
+      "validThrough": "2027-01-31T23:59:59+05:30",
+      "employmentType": "FULL_TIME",
+      "directApply": true,
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "RRB Recruitment Board",
+        "sameAs": "https://indianrailways.gov.in"
+      },
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "All India / Central",
+          "addressRegion": "All India / Central",
+          "addressCountry": "IN"
+        }
+      },
+      "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form"
+    },
+    {
+      "@context": "https://schema.org/",
+      "@type": "JobPosting",
       "title": "RRB Calendar 2027 | Railway New Vacancy 2027 Calendar | RRB Exam Calendar 2027 #rrb #railway",
       "description": "<p>Official notification for RRB Calendar 2027 | Railway New Vacancy 2027 Calendar | RRB Exam Calendar 2027 #rrb #railway. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.</p>",
       "identifier": {
@@ -1268,6 +1298,36 @@
           "@type": "PostalAddress",
           "addressLocality": "Odisha",
           "addressRegion": "Odisha",
+          "addressCountry": "IN"
+        }
+      },
+      "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form"
+    },
+    {
+      "@context": "https://schema.org/",
+      "@type": "JobPosting",
+      "title": "Bihar Police Vacancy 2027 🔥 बड़ी खुशखबरी | 35% महिला आरक्षण पर बड़ा फैसला | CSBC | Amit Sir #Shorts",
+      "description": "<p>Official notification for Bihar Police Vacancy 2027 🔥 बड़ी खुशखबरी | 35% महिला आरक्षण पर बड़ा फैसला | CSBC | Amit Sir #Shorts. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.</p>",
+      "identifier": {
+        "@type": "PropertyValue",
+        "name": "SARKARI NAUKAR BANEGA",
+        "value": "04f55ecf1dea"
+      },
+      "datePosted": "2026-12-30",
+      "validThrough": "2027-01-31T23:59:59+05:30",
+      "employmentType": "FULL_TIME",
+      "directApply": true,
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "Bihar Recruitment Board",
+        "sameAs": "https://licindia.in"
+      },
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Bihar",
+          "addressRegion": "Bihar",
           "addressCountry": "IN"
         }
       },
@@ -2273,67 +2333,6 @@
         }
       },
       "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form"
-    },
-    {
-      "@context": "https://schema.org/",
-      "@type": "JobPosting",
-      "title": "JKSSB Constable Recruitment: Waheed Para Questions Disparity in Regional Allocation",
-      "description": "<p>Official notification for JKSSB Constable Recruitment: Waheed Para Questions Disparity in Regional Allocation. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.</p>",
-      "identifier": {
-        "@type": "PropertyValue",
-        "name": "SARKARI NAUKAR BANEGA",
-        "value": "402d49008daa"
-      },
-      "datePosted": "2026-12-29",
-      "validThrough": "2027-01-28T23:59:59+05:30",
-      "employmentType": "FULL_TIME",
-      "directApply": true,
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "JKSSB Recruitment Board",
-        "sameAs": "https://ssc.gov.in"
-      },
-      "jobLocation": {
-        "@type": "Place",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "All India / Central",
-          "addressRegion": "All India / Central",
-          "addressCountry": "IN"
-        }
-      },
-      "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form"
-    },
-    {
-      "@context": "https://schema.org/",
-      "@type": "JobPosting",
-      "title": "RRB Group D Recruitment 2026: 35,600 Vacancies Announced; Check Dates, Eligibility, Salary, and How to Apply?",
-      "description": "<p>Official notification for RRB Group D Recruitment 2026: 35,600 Vacancies Announced; Check Dates, Eligibility, Salary, and How to Apply?. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.</p>",
-      "identifier": {
-        "@type": "PropertyValue",
-        "name": "SARKARI NAUKAR BANEGA",
-        "value": "7062d2679d0d"
-      },
-      "datePosted": "2026-12-29",
-      "validThrough": "2027-01-28T23:59:59+05:30",
-      "employmentType": "FULL_TIME",
-      "directApply": true,
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "RRB Recruitment Board",
-        "sameAs": "https://indianrailways.gov.in"
-      },
-      "jobLocation": {
-        "@type": "Place",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "All India / Central",
-          "addressRegion": "All India / Central",
-          "addressCountry": "IN"
-        }
-      },
-      "keywords": "sarkari naukri, sarkari result, sarkari naukar banega, free job alert, govt job 2026, recruitment, online form",
-      "totalJobOpenings": 35600
     }
   ]
 }
